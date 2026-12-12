@@ -1,0 +1,2 @@
+# Python benchmark tooling
+psutil==7.1.3

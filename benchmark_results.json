@@ -1,0 +1,2106 @@
+{
+  "started_utc": "2026-12-12T11:47:08.580405+00:00",
+  "host": "FRACTAL",
+  "runtime": "b12977",
+  "model": "UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+  "profiles": {
+    "default": {
+      "config": {
+        "host": "127.0.0.1",
+        "port": 8000,
+        "alias": "qwen4-35b-a3b-ud-iq4-xs",
+        "context": 32768,
+        "batch": 1024,
+        "ubatch": 256,
+        "threads": 8,
+        "gpu_layers": 99,
+        "cpu_expert_layers": 0,
+        "flash_attention": "on",
+        "cache_k": "q8_0",
+        "cache_v": "q8_0",
+        "mtp_depth": 1,
+        "api_key_file": null,
+        "min_free_vram_mib": 1024
+      },
+      "rows": [
+        {
+          "ttft_s": 1.1259009999921545,
+          "elapsed_s": 2.250467999954708,
+          "token_events": 128,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 1024,
+            "prompt_ms": 1107.059,
+            "prompt_per_token_ms": 1.0811123046875,
+            "prompt_per_second": 924.973285073334,
+            "predicted_n": 128,
+            "predicted_ms": 1124.947,
+            "predicted_per_token_ms": 8.857850393700787,
+            "predicted_per_second": 112.89420746044037,
+            "draft_n": 80,
+            "draft_n_accepted": 46
+          },
+          "usage": {},
+          "output": " The code must be exact. The summary must include the wind speed, shipment number, and logged readings for each station.\n\nYour answer is helpful in the work of the organization. In the case of the need to coordinate actions, the information will be passed to the appropriate service. You must not invent any facts that are not stated in the source text. If an error is found, the old version is replaced. The new version is correct and complete. No extra commentary, interpretation, or subjective evaluation is added. The tone is factual and neutral. The list is presented in order. Each station is listed separately. The wind speed increases by",
+          "reasoning": "",
+          "workload": 1024,
+          "requested_prompt_tokens": 1024,
+          "telemetry": {
+            "cpu_pct": {
+              "min": 0.0,
+              "max": 42.8,
+              "mean": 26.18
+            },
+            "system_ram_used_mib": {
+              "min": 31124.65,
+              "max": 31919.62,
+              "mean": 31635.49
+            },
+            "process_rss_mib": {
+              "min": 19845.64,
+              "max": 20479.42,
+              "mean": 20316.14
+            },
+            "dedicated_gpu_mib": {
+              "min": 20676.0,
+              "max": 20766.0,
+              "mean": 20736.33
+            },
+            "free_gpu_mib": {
+              "min": 3557.0,
+              "max": 3647.0,
+              "mean": 3586.67
+            },
+            "gpu_util_pct": {
+              "min": 1.0,
+              "max": 100.0,
+              "mean": 51.83
+            },
+            "gpu_temp_c": {
+              "min": 50.0,
+              "max": 60.0,
+              "mean": 55.0
+            },
+            "gpu_power_w": {
+              "min": 38.09,
+              "max": 298.26,
+              "mean": 146.95
+            },
+            "process_shared_gpu_mib": {
+              "min": 146.0,
+              "max": 146.0,
+              "mean": 146.0
+            },
+            "process_dedicated_gpu_mib": {
+              "min": 20305.81,
+              "max": 20369.81,
+              "mean": 20347.48
+            }
+          }
+        },
+        {
+          "ttft_s": 1.4795781999710016,
+          "elapsed_s": 2.3853894000058062,
+          "token_events": 128,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 4096,
+            "prompt_ms": 1469.077,
+            "prompt_per_token_ms": 0.358661376953125,
+            "prompt_per_second": 2788.145209543135,
+            "predicted_n": 128,
+            "predicted_ms": 905.579,
+            "predicted_per_token_ms": 7.130543307086614,
+            "predicted_per_second": 140.24176797385982,
+            "draft_n": 68,
+            "draft_n_accepted": 59
+          },
+          "usage": {},
+          "output": "\nThe reference code for the Aurora relay is MAPLE-4726. The field journal records sequential station entries from Station 00000 through Station 00123. Each entry lists a wind speed in km/h, a cumulative shipment number, and crew-logged battery, tide, and antenna readings. Wind speed increases by 1 km/h per station until it resets to 0 km/h at Station 00083. Shipment numbers increase by 17 per station, reaching 2074 at Station 00123. The final entry is cut off at",
+          "reasoning": "",
+          "workload": 4096,
+          "requested_prompt_tokens": 4096,
+          "telemetry": {
+            "cpu_pct": {
+              "min": 0.0,
+              "max": 60.3,
+              "mean": 41.27
+            },
+            "system_ram_used_mib": {
+              "min": 31640.44,
+              "max": 31973.94,
+              "mean": 31753.85
+            },
+            "process_rss_mib": {
+              "min": 20351.1,
+              "max": 20509.14,
+              "mean": 20429.19
+            },
+            "dedicated_gpu_mib": {
+              "min": 20762.0,
+              "max": 20766.0,
+              "mean": 20763.33
+            },
+            "free_gpu_mib": {
+              "min": 3557.0,
+              "max": 3561.0,
+              "mean": 3559.67
+            },
+            "gpu_util_pct": {
+              "min": 81.0,
+              "max": 97.0,
+              "mean": 89.33
+            },
+            "gpu_temp_c": {
+              "min": 60.0,
+              "max": 63.0,
+              "mean": 62.0
+            },
+            "gpu_power_w": {
+              "min": 298.26,
+              "max": 366.11,
+              "mean": 326.17
+            },
+            "process_shared_gpu_mib": {
+              "min": 146.0,
+              "max": 146.0,
+              "mean": 146.0
+            },
+            "process_dedicated_gpu_mib": {
+              "min": 20369.81,
+              "max": 20369.81,
+              "mean": 20369.81
+            }
+          }
+        },
+        {
+          "ttft_s": 2.942276799993124,
+          "elapsed_s": 3.882416900014505,
+          "token_events": 128,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 8192,
+            "prompt_ms": 2926.6,
+            "prompt_per_token_ms": 0.3572509765625,
+            "prompt_per_second": 2799.152600287023,
+            "predicted_n": 128,
+            "predicted_ms": 939.735,
+            "predicted_per_token_ms": 7.399488188976378,
+            "predicted_per_second": 135.14448222105167,
+            "draft_n": 68,
+            "draft_n_accepted": 58
+          },
+          "usage": {},
+          "output": "\n\nThe reference code is MAPLE-4726. The field journal records sequential station logs for the Aurora relay. Each entry lists a station number, wind speed in km/h, a cumulative shipment count, and a note that the crew logged battery, tide, and antenna readings. Wind speed increases by 1 km/h per station from 0 to 82 km/h, then resets to 0 and repeats. Shipment counts increase by 17 per station, starting at 0000 and reaching 4199 by Station 00247. The crew consistently logs battery, tide,",
+          "reasoning": "",
+          "workload": 8192,
+          "requested_prompt_tokens": 8192,
+          "telemetry": {
+            "cpu_pct": {
+              "min": 0.0,
+              "max": 58.3,
+              "mean": 45.28
+            },
+            "system_ram_used_mib": {
+              "min": 31676.72,
+              "max": 31843.36,
+              "mean": 31738.16
+            },
+            "process_rss_mib": {
+              "min": 20378.69,
+              "max": 20524.35,
+              "mean": 20429.7
+            },
+            "dedicated_gpu_mib": {
+              "min": 20762.0,
+              "max": 20762.0,
+              "mean": 20762.0
+            },
+            "free_gpu_mib": {
+              "min": 3561.0,
+              "max": 3561.0,
+              "mean": 3561.0
+            },
+            "gpu_util_pct": {
+              "min": 66.0,
+              "max": 98.0,
+              "mean": 90.3
+            },
+            "gpu_temp_c": {
+              "min": 62.0,
+              "max": 65.0,
+              "mean": 64.0
+            },
+            "gpu_power_w": {
+              "min": 313.69,
+              "max": 368.16,
+              "mean": 347.32
+            },
+            "process_shared_gpu_mib": {
+              "min": 146.0,
+              "max": 146.0,
+              "mean": 146.0
+            },
+            "process_dedicated_gpu_mib": {
+              "min": 20369.81,
+              "max": 20369.81,
+              "mean": 20369.81
+            }
+          }
+        },
+        {
+          "ttft_s": 5.942364099959377,
+          "elapsed_s": 6.9410790000110865,
+          "token_events": 128,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 16384,
+            "prompt_ms": 5925.487,
+            "prompt_per_token_ms": 0.36166302490234375,
+            "prompt_per_second": 2765.0048004493133,
+            "predicted_n": 128,
+            "predicted_ms": 998.084,
+            "predicted_per_token_ms": 7.858929133858267,
+            "predicted_per_second": 127.24379911911221,
+            "draft_n": 70,
+            "draft_n_accepted": 56
+          },
+          "usage": {},
+          "output": "\n\nAnswered\n\nThe reference code for the Aurora relay is MAPLE-4726.\nThe field journal records stations 00000 through 00496 with wind speeds and shipment numbers.\nEach station entry includes crew logged battery, tide, and antenna readings.\nWind speed cycles from 0 to 82 km/h before resetting to 0 km/h.\nShipment numbers increase by 17 per station and reset after reaching 7905.\n\n#AuroraRelay / FieldJournal\nThe journal confirms the MAPLE-4726 reference code and",
+          "reasoning": "",
+          "workload": 16384,
+          "requested_prompt_tokens": 16384,
+          "telemetry": {
+            "cpu_pct": {
+              "min": 0.0,
+              "max": 71.0,
+              "mean": 53.15
+            },
+            "system_ram_used_mib": {
+              "min": 31614.45,
+              "max": 31872.76,
+              "mean": 31702.61
+            },
+            "process_rss_mib": {
+              "min": 20392.82,
+              "max": 20541.68,
+              "mean": 20420.92
+            },
+            "dedicated_gpu_mib": {
+              "min": 20760.0,
+              "max": 20760.0,
+              "mean": 20760.0
+            },
+            "free_gpu_mib": {
+              "min": 3563.0,
+              "max": 3563.0,
+              "mean": 3563.0
+            },
+            "gpu_util_pct": {
+              "min": 17.0,
+              "max": 98.0,
+              "mean": 85.24
+            },
+            "gpu_temp_c": {
+              "min": 62.0,
+              "max": 67.0,
+              "mean": 65.59
+            },
+            "gpu_power_w": {
+              "min": 298.72,
+              "max": 368.92,
+              "mean": 353.01
+            },
+            "process_shared_gpu_mib": {
+              "min": 146.0,
+              "max": 146.0,
+              "mean": 146.0
+            },
+            "process_dedicated_gpu_mib": {
+              "min": 20369.81,
+              "max": 20369.81,
+              "mean": 20369.81
+            }
+          }
+        },
+        {
+          "ttft_s": 12.545682900003158,
+          "elapsed_s": 13.575045700010378,
+          "token_events": 127,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 32640,
+            "prompt_ms": 12528.224,
+            "prompt_per_token_ms": 0.38383039215686277,
+            "prompt_per_second": 2605.3174017322804,
+            "predicted_n": 127,
+            "predicted_ms": 1015.443,
+            "predicted_per_token_ms": 8.059071428571428,
+            "predicted_per_second": 124.08377427388835,
+            "draft_n": 68,
+            "draft_n_accepted": 59
+          },
+          "usage": {},
+          "output": "\n\nThe reference code is MAPLE-4726. The field journal records readings from Station 00000 through Station 00991. Each station logs wind speed, shipment number, and battery, tide, and antenna readings. Wind speed cycles from 0 to 82 km/h and then repeats. Shipment numbers increase by 17 per station and wrap after 7999. The crew logs battery, tide, and antenna readings at every station. The journal ends at Station 00991 with wind 78 km/h and shipment 0992",
+          "reasoning": "",
+          "workload": 32768,
+          "requested_prompt_tokens": 32640,
+          "telemetry": {
+            "cpu_pct": {
+              "min": 0.0,
+              "max": 68.4,
+              "mean": 53.81
+            },
+            "system_ram_used_mib": {
+              "min": 31676.57,
+              "max": 32119.45,
+              "mean": 31736.4
+            },
+            "process_rss_mib": {
+              "min": 20414.48,
+              "max": 20560.21,
+              "mean": 20432.46
+            },
+            "dedicated_gpu_mib": {
+              "min": 20760.0,
+              "max": 20761.0,
+              "mean": 20760.88
+            },
+            "free_gpu_mib": {
+              "min": 3562.0,
+              "max": 3563.0,
+              "mean": 3562.12
+            },
+            "gpu_util_pct": {
+              "min": 37.0,
+              "max": 99.0,
+              "mean": 92.62
+            },
+            "gpu_temp_c": {
+              "min": 65.0,
+              "max": 70.0,
+              "mean": 68.71
+            },
+            "gpu_power_w": {
+              "min": 304.87,
+              "max": 369.19,
+              "mean": 360.29
+            },
+            "process_shared_gpu_mib": {
+              "min": 146.0,
+              "max": 146.0,
+              "mean": 146.0
+            },
+            "process_dedicated_gpu_mib": {
+              "min": 20369.81,
+              "max": 20369.81,
+              "mean": 20369.81
+            }
+          }
+        }
+      ],
+      "load_seconds": 10.855,
+      "server_log": "C:\\Dev\\Qwen4\\logs\\server-20261212-124709-081.err.log",
+      "chat": {
+        "reasoning": {
+          "ttft_s": 0.42585140001028776,
+          "elapsed_s": 21.629928199981805,
+          "client_decode_tps": 144.83063936101783,
+          "token_events": 3068,
+          "finish_reason": "length",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 56,
+            "prompt_ms": 413.511,
+            "prompt_per_token_ms": 7.384125,
+            "prompt_per_second": 135.42565977688622,
+            "predicted_n": 3072,
+            "predicted_ms": 21203.36,
+            "predicted_per_token_ms": 6.904382937154022,
+            "predicted_per_second": 144.83553550003396,
+            "draft_n": 1664,
+            "draft_n_accepted": 1407
+          },
+          "usage": {
+            "completion_tokens": 3072,
+            "prompt_tokens": 56,
+            "total_tokens": 3128,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "output": "## The key idea\n\n15 = 11 + 4, and 4 = 11 − 7. So I need a way to \"catch\" a 4‑minute interval, and the trick is to let the 7‑minute glass accumulate sand for 4 minutes and then flip it — the sand that has fallen becomes a 4‑minute timer.\n\n## The procedure\n\n| Time | Event | Action |\n|---|---|---|\n| **0:00** | Start timing | Turn **both** glasses over at the same instant |\n| **7:00** | 7‑min glass runs out | Immediately **flip the 7‑min glass** (start it again) |\n| **11:00** | 11‑min glass runs out | Immediately **flip the 7‑min glass** again |\n| **15:00**",
+          "reasoning": "We have a 7-minute and an 11-minute hourglass. We need to measure exactly 15 minutes, starting with both hourglasses full (i.e., we start timing at time 0 when both are flipped/started).\n\nClassic approach: Start both at time 0. The 7 runs out at 7, flip it. The 11 runs out at 11, flip it. At 14, the 7 runs out again (7+7=14). At 14, flip the 11-minute glass — it has been running for 3 minutes (11 to 14), so it has 3 minutes of sand in the top... wait, let's think.\n\nAt time 11, the 11-minute glass empties. Flip it immediately: it now has 11 minutes of sand in top. At time 14, 3 minutes have elapsed, so 3 minutes worth of sand has flowed to the bottom; 8 minutes worth remains on top. If we flip it at 14, then the 3 minutes worth that's on the bottom is now on top, and it will run out in exactly 3 minutes → at time 17. That gives 17, not 15.\n\nAlternative: We want 15 = 11 + 4, or 15 = 7 + 8, or 15 = 4 + 11, or 15 = 7+7+1.\n\nHmm, 15 = 11 + 4. How to get 4? 11 - 7 = 4. So: start both at 0. At 7, the 7-glass empties; the 11-glass has 4 minutes left. At 11, the 11-glass empties — that's 11 minutes elapsed. Now flip the 7-glass? Hmm.\n\nBetter: 15 = 7 + 7 + 1? 1 minute = 11 - 2*... hmm.\n\nLet's think: 15 = 4 + 11 where 4 = 11 - 7. Start both at time 0. At t=7, 7-glass empties, 11-glass has 4 min left. At t=11, 11-glass empties (11 minutes measured). Now we need 4 more minutes. Flip the 11-glass at t=11 and... no.\n\nAlternative: at t=7, flip the 7-glass (restart it). At t=11, the 11-glass empties; the 7-glass has been running 4 minutes since t=7, so it has 3 minutes left. Hmm.\n\nLet's think about getting 4 minutes: at t=7 flip the 7-glass. At t=11 flip the 11-glass? Then 11-glass runs 11 to 22. Not helpful.\n\nApproach: 15 = 11 + 4 where 4 = time from t=7 to t=11. So: start both at 0. At t=11 the 11-glass empties — that's 11 minutes. Then we need 4 more. To get 4 more: at t=7 we flipped the 7-glass, so it would run out at 14. Hmm, that gives 3 more minutes at 14 → 14.\n\nAlternative: at t=7, flip the 7-glass. At t=14 it empties (14 minutes). Then flip the 11-glass? At t=14 the 11-glass has been running since t=11 (flipped at 11), so 3 minutes elapsed, 8 remaining on top, 3 on bottom. Flip it at 14: 3 minutes on top → runs out at 17.\n\nHmm, we want 15. Let's consider: 15 = 7 + 8, and 8 = 11 - 3. Hmm.\n\nLet's think systematically. We can flip glasses at any time. The measurable times are combinations. Let's find a scheme giving 15.\n\nIdea: Start both at t=0. At t=7, the 7-glass empties. Immediately flip the 11-glass? No wait — at t=7 the 11-glass has 4 minutes left in the top. If we flip it at t=7, then the top has 7 minutes worth (the sand that fell, which is 7 minutes worth). Hmm, that gives 7 more minutes → t=14. Not helpful directly.\n\nBetter idea: at t=7, flip the 7-glass. At t=11, the 11-glass empties. Now flip the 7-glass? At t=11 the 7-glass has been running 4 minutes since t=7, so 4 minutes worth is on the bottom, 3 on top. Flipping it puts 4 minutes worth on top → runs out at t=15! Yes!\n\nSo: Start both at t=0. At t=7 (7-glass empties), flip the 7-glass. At t=11 (11-glass empties), flip the 7-glass again — it has 4 minutes of sand in the bottom (ran 4 minutes from t=7 to t=11), so it will now run for exactly 4 minutes, ending at t=15.\n\nWait, but careful: at t=11, the 7-glass has 3 minutes remaining on top and 4 minutes on bottom. Flipping it: 4 minutes on top, 3 on bottom. It runs out in 4 minutes → t=15. \n\nBut actually, we need to measure 15 minutes total starting from t=0. So the total elapsed time from start to the final event is 15 minutes. Yes: the final event is the 7-glass running out at t=15.\n\nAlternatively simpler: at t=11, flip the 7-glass... but wait, we need to have flipped it at t=7 for the sand to accumulate. Actually alternative: don't flip at 7; at t=11 the 7-glass has been running since t=7 (it emptied at 7, so it's empty). Hmm, if we don't flip at 7, the 7-glass is empty from t=7 to t=11. Then flipping at 11 gives 7 minutes → t=18. So we do need the flip at 7.\n\nAlternative solution: 15 = 11 + 4 where 4 comes from... Another approach: Start both. At t=7 flip the 7. At t=11 flip the 11 (now 11 runs from 11 to 22) — no.\n\nAnother: Start both at 0. At t=7, flip the 7-glass. At t=14, the 7-glass empties (14 min). Hmm.\n\nAnother approach: 15 = 7 + 8: Start both. At t=7 flip 7-glass. At t=11 flip 11-glass... \n\nLet me also double-check an alternative: Start both. At t=7, the 7-glass empties; flip the 11-glass at that moment: top now has 7 minutes worth. At t=14, the 7-glass (flipped at 7) empties again — 14 minutes. Hmm.\n\nThe cleanest: \n- t=0: start both hourglasses.\n- t=7: 7-min glass empties → flip it immediately.\n- t=11: 11-min glass empties → flip the 7-min glass immediately (it has 4 minutes of sand accumulated in the bottom).\n- t=15: 7-min glass empties → stop. Total = 15 minutes.\n\nLet me verify the sand amounts: 7-glass flipped at t=7 runs full 7 minutes; at t=11 it has run 4 minutes, so 4/7 of sand in bottom, 3/7 in top. Flip: 4/7 on top, takes 4 minutes to drain → t=15. ✓.\n\nAlso note: the 11-glass is empty from t=11 onward, irrelevant.\n\nAlternatively, another solution: 15 = 11 + 4 using the 11-glass: Start both. At t=7 flip the 7-glass. At t=11, 11-glass empties; flip the 11-glass? No.\n\nAnother known solution: Start both. At t=7 flip 7. At t=11 flip 11 (it now runs 11→22). At t=14 the 7-glass empties; flip the 11-glass: it has run 3 minutes since t=11, so 3 minutes on bottom → flip gives 3 minutes on top → runs out at t=17. Not 15.\n\nSo my solution is good. Let me also present an alternative: measure 15 as 7+7+1? 1 minute = ... hmm, harder.\n\nAnother alternative: Start both. At t=7 flip the 7-glass. At t=11 flip the 7-glass? That's what we did.\n\nAlternatively: Start both. At t=7, flip the 11-glass (7 minutes worth now on top). At t=14, the 7-glass (flipped at 7) empties. Hmm, at t=14 the 11-glass has run 7 minutes since t=7, so it's empty at t=14. Not useful.\n\nI'll present the main solution with a clear timeline table, plus verification. Maybe mention the general principle: 15 = 11 + 4 and 4 = 11 − 7.\n\nLet me write it up nicely.\n\nAlso I could mention an alternative solution: 15 = 7 + 8 where 8 = 11 - 3... Let's check: Start both. At t=7 flip 7-glass. At t=11 flip 11-glass? Hmm, at t=11 flip the 11-glass: top has 11. At t=14 the 7-glass empties (14 min). Flip the 11-glass at t=14: 3 minutes on bottom → 3 min on top → empties at 17. Not 15.\n\nAnother: Start both. At t=7 flip 7-glass. At t=11 flip 11-glass. At t=18 the 11-glass empties... no.\n\nAlternative solution using 4 = 11 - 7 differently: Start both. At t=7, the 11-glass has 4 minutes left. Let that run out at t=11 (that's the 4). Then... we need 11 more: flip the 11-glass at t=11 and it runs to t=22. Total 22. Or start the 11-glass at t=4? Can't.\n\nHmm, what about: 15 = 4 + 11 where the 4 is measured first and then the 11-glass is started. To measure 4 first: start both at 0, at t=7 flip the 7-glass... no, to get 4 minutes we need to start the 11-glass at t=7? Actually: start both at t=0. At t=7, the 7-glass empties; flip the 11-glass? No — the 11-glass has 4 minutes left, so it will run out at t=11. Hmm, we want to measure 4 minutes and then start an 11-minute run. \n\nAlternative: Start both at 0. At t=7 flip the 7-glass. At t=11 flip the 7-glass (4 min on top). At t=15 the 7-glass empties — done, 15 minutes. That's the solution.\n\nAnother possible: at t=11, flip the 11-glass and at t=15... no.\n\nI'll present the one solution clearly, maybe with a note on why it works and a check. Also mention that the 11-minute glass is only used once (as a 4-minute marker after the 7-glass's first run).\n\nLet me write the answer with a timeline.\n\nAlso worth noting: an equivalent framing — the 11-glass serves to tell you when the 7-glass has been running for 4 minutes since its restart, and flipping it converts that 4 minutes of accumulated sand into a 4-minute timer.\n\nI'll write it up."
+        },
+        "python": {
+          "ttft_s": 0.16638830001465976,
+          "elapsed_s": 9.844038099981844,
+          "client_decode_tps": 146.6265084323274,
+          "token_events": 1390,
+          "finish_reason": "stop",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 54,
+            "prompt_ms": 123.103,
+            "prompt_per_token_ms": 2.279685185185185,
+            "prompt_per_second": 438.65705953551094,
+            "predicted_n": 1420,
+            "predicted_ms": 9677.341,
+            "predicted_per_token_ms": 6.819831571529246,
+            "predicted_per_second": 146.63118722384587,
+            "draft_n": 763,
+            "draft_n_accepted": 657
+          },
+          "usage": {
+            "completion_tokens": 1420,
+            "prompt_tokens": 54,
+            "total_tokens": 1474,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "output": "```python\nfrom typing import Iterable, List, Sequence, Tuple\n\nInterval = Tuple[float, float]\n\n\ndef merge_intervals(intervals: Iterable[Sequence[float]]) -> List[Interval]:\n    \"\"\"\n    Merge overlapping or touching closed intervals.\n\n    Two closed intervals [a, b] and [c, d] are merged when they overlap\n    (b >= c) or merely touch (b == c), e.g. [1, 3] + [3, 5] -> [1, 5].\n\n    Args:\n        intervals: Any iterable of 2-element sequences (lists or tuples).\n                   May be empty. The input is never modified, and no\n                   element of it is returned by reference.\n\n    Returns:\n        A new list of (start, end) tuples, sorted by start, with no\n        overlaps or touching pairs. Empty input yields an empty list.\n\n    Complexity: O(n log n) time, O(n) extra space.\n    \"\"\"\n    # Copy + normalize into fresh tuples so the caller's objects are untouched.\n    normalized: List[Interval] = sorted((start, end) for start, end in intervals)\n\n    if not normalized:\n        return []\n\n    merged: List[Interval] = []\n    cur_start, cur_end = normalized[0]\n\n    for start, end in normalized[1:]:\n        if start <= cur_end:          # overlapping or touching\n            if end > cur_end:         # extend the current interval\n                cur_end = end\n        else:\n            merged.append((cur_start, cur_end))\n            cur_start, cur_end = start, end\n\n    merged.append((cur_start, cur_end))\n    return merged\n\n\nif __name__ == \"__main__\":\n    data = [[1, 3], [2, 6], [8, 10], [15, 18], [15, 20]]\n    snapshot = [list(iv) for iv in data]\n\n    # Assertion 1: overlapping and touching intervals collapse correctly.\n    assert merge_intervals(data) == [(1, 6), (8, 10), (15, 20)]\n\n    # Assertion 2: caller's data is unmutated, and empty input is handled.\n    assert data == snapshot and merge_intervals([]) == []\n\n    print(\"All assertions passed.\")\n```\n\nNotes:\n\n- **Touching counts as mergeable** because the comparison is `start <= cur_end` (not `<`), so `[1, 3]` and `[3, 5]` become `[1, 5]`.\n- **No mutation / no aliasing:** the generator expression builds brand-new tuples, so neither the input list nor its inner lists are modified, and the returned tuples don't share storage with the caller's objects.\n- **Empty input** short-circuits to `[]` (the `if not normalized` guard also protects against `intervals` being any empty iterable).\n- If you prefer lists in the output, use `[[s, e] for s, e in merge_intervals(intervals)]`.",
+          "reasoning": "The user wants Python 3 code for `merge_intervals(intervals)` that merges overlapping or touching closed intervals. Support empty input, don't mutate caller's data. Include two assertions.\n\nLet me write clean code.\n\nKey points:\n- Closed intervals [a, b]. Touching means e.g. [1,3] and [3,5] → merge to [1,5].\n- Empty input → return empty list.\n- Don't mutate caller's data: build new lists of tuples (or lists) rather than modifying input. Also should not return references to input sublists — return new tuples.\n- Include two assertions — probably assertions demonstrating behavior, e.g. in a `__main__` block or doctest-like asserts. Let's include two assertions verifying merging and empty input.\n\nImplementation:\n\n```python\nfrom typing import Iterable, List, Sequence, Tuple\n\nNumber = float  # or int\n\ndef merge_intervals(intervals):\n    \"\"\"Return a new sorted list of merged closed intervals.\"\"\"\n    if not intervals:\n        return []\n    # normalize into tuples, avoiding aliasing caller's objects\n    normalized = sorted((start, end) for start, end in intervals)\n    merged = []\n    cur_start, cur_end = normalized[0]\n    for start, end in normalized[1:]:\n        if start <= cur_end:  # overlapping or touching\n            if end > cur_end:\n                cur_end = end\n        else:\n            merged.append((cur_start, cur_end))\n            cur_start, cur_end = start, end\n    merged.append((cur_start, cur_end))\n    return merged\n```\n\nNote: `sorted` on generator of tuples works. But if input contains lists, `sorted((start, end) for start, end in intervals)` creates new tuples — good, no mutation.\n\nEdge: intervals could be given as lists; unpacking works.\n\nAlso handle validation? Maybe assert start <= end. But requirement says \"Include two assertions\" — I'll include two assertions in a test/demo section. Maybe also an assertion inside the function? Let's keep two assertions in the demo block, clearly labeled.\n\nActually, maybe better: include two assertions as part of the code demonstrating correctness. I'll write:\n\n```python\nif __name__ == \"__main__\":\n    data = [[1, 3], [2, 6], [8, 10], [15, 18]]\n    snapshot = [list(iv) for iv in data]\n    assert merge_intervals(data) == [(1, 6), (8, 10), (15, 18)]\n    assert data == snapshot and merge_intervals([]) == []\n```\n\nThat's two assertions: one for merging, one for non-mutation + empty input. Good.\n\nLet me also mention complexity O(n log n).\n\nI'll present the code with brief explanation.\n\nAlso consider intervals with equal start: [1,4],[1,5] → sorted gives (1,4),(1,5); start=1 <= cur_end=4 → cur_end=5. Good.\n\nTouching: [1,3],[3,5] → start=3 <= 3 → merged (1,5). Good.\n\nNon-touching: [1,2],[4,5] → 4 > 2 → separate. Good.\n\nReturn type: list of tuples. Maybe mention that if you want lists, convert.\n\nWrite final answer."
+        },
+        "math": {
+          "ttft_s": 0.1435300000011921,
+          "elapsed_s": 10.211897399974987,
+          "client_decode_tps": 156.72848807683627,
+          "token_events": 1553,
+          "finish_reason": "stop",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 60,
+            "prompt_ms": 121.128,
+            "prompt_per_token_ms": 2.0188,
+            "prompt_per_second": 495.3437685753914,
+            "predicted_n": 1579,
+            "predicted_ms": 10068.226,
+            "predicted_per_token_ms": 6.380371356147022,
+            "predicted_per_second": 156.730689199865,
+            "draft_n": 805,
+            "draft_n_accepted": 774
+          },
+          "usage": {
+            "completion_tokens": 1579,
+            "prompt_tokens": 60,
+            "total_tokens": 1639,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "output": "## Setting Up\n\nWe need $n$ satisfying the system\n\n$$n \\equiv 3 \\pmod 7,\\qquad n \\equiv 4 \\pmod 9,\\qquad n \\equiv 8 \\pmod{11}.$$\n\nSince $7, 9, 11$ are pairwise coprime, the CRT guarantees a unique solution modulo $7\\cdot 9\\cdot 11 = 693$.\n\n## Step 1: Combine the first two congruences\n\nWrite $n = 9k + 4$ (this automatically gives $n \\equiv 4 \\pmod 9$). Substitute into the first congruence:\n\n$$9k + 4 \\equiv 3 \\pmod 7$$\n\nSince $9 \\equiv 2 \\pmod 7$:\n\n$$2k \\equiv -1 \\equiv 6 \\pmod 7$$\n\nMultiply by $4$ (the inverse of $2$ mod $7$, since $2\\cdot 4 = 8 \\equiv 1$):\n\n$$k \\equiv 24 \\equiv 3 \\pmod 7$$\n\nSo $k = 7m + 3$, giving\n\n$$n = 9(7m+3) + 4 = 63m + 31.$$\n\n(Check: $31 = 4\\cdot7+3$ ✓ and $31 = 3\\cdot 9 + 4$ ✓.)\n\n## Step 2: Impose the third congruence\n\n$$63m + 31 \\equiv 8 \\pmod{11}$$\n\nReduce: $63 \\equiv 8 \\pmod{11}$ and $31 \\equiv 9 \\pmod{11}$, so\n\n$$8m + 9 \\equiv 8 \\pmod{11} \\quad\\Longrightarrow\\quad 8m \\equiv -1 \\equiv 10 \\pmod{11}.$$\n\nThe inverse of $8$ mod $11$ is $7$, because $8 \\cdot 7 = 56 = 55 + 1 \\equiv 1$. Thus\n\n$$m \\equiv 7 \\cdot 10 = 70 \\equiv 4 \\pmod{11}.$$\n\n## Step 3: Extract the answer\n\nTaking $m = 4$:\n\n$$n = 63(4) + 31 = 252 + 31 = \\boxed{283}$$\n\nThe full solution set is $n \\equiv 283 \\pmod{693}$, i.e. $283, 976, 1669, \\dots$\n\n## Verification\n\n- $283 = 7\\cdot 40 + 3 \\Rightarrow 283 \\bmod 7 = 3$ ✓\n- $283 = 9\\cdot 31 + 4 \\Rightarrow 283 \\bmod 9 = 4$ ✓\n- $283 = 11\\cdot 25 + 8 \\Rightarrow 283 \\bmod 11 = 8$ ✓\n\n**Cross-check via the CRT formula:** with $M = 693$, $M_1 = 99,\\ M_2 = 77,\\ M_3 = 63$:\n$99 \\equiv 1 \\pmod 7$ (inverse $1$), $77 \\equiv 5 \\pmod 9$ (inverse $2$), $63 \\equiv 8 \\pmod{11}$ (inverse $7$).\n\n$$n \\equiv 3(99)(1) + 4(77)(2) + 8(63)(7) = 297 + 616 + 3528 = 4441 \\equiv 4441 - 6\\cdot693 = 283 \\pmod{693}$$\n\nSame answer.",
+          "reasoning": "We need n ≡ 3 mod 7, n ≡ 4 mod 9, n ≡ 8 mod 11. Modulus 7·9·11 = 693.\n\nSolve: n ≡ 3 mod 7, n ≡ 4 mod 9.\n\nn = 9k + 4. 9k + 4 ≡ 3 mod 7 → 2k + 4 ≡ 3 mod 7 → 2k ≡ -1 ≡ 6 mod 7 → k ≡ 3 mod 7 (since 2·3=6). So k = 7m + 3, n = 9(7m+3)+4 = 63m + 31.\n\nNow n ≡ 8 mod 11: 63m + 31 ≡ 8 mod 11. 63 mod 11 = 8 (55+8). 31 mod 11 = 9. So 8m + 9 ≡ 8 mod 11 → 8m ≡ -1 ≡ 10 mod 11. Inverse of 8 mod 11: 8·7 = 56 = 55+1 ≡ 1, so inverse is 7. m ≡ 7·10 = 70 ≡ 70 - 66 = 4 mod 11. So m = 4: n = 63·4 + 31 = 252 + 31 = 283.\n\nCheck: 283 / 7 = 40·7 = 280, remainder 3 ✓. 283 / 9 = 31·9 = 279, remainder 4 ✓. 283 / 11 = 25·11 = 275, remainder 8 ✓.\n\nGeneral solution n ≡ 283 mod 693. Smallest positive: 283.\n\nLet me also show CRT formula approach as verification.\n\nCRT: M = 693, M1 = 99, M2 = 77, M3 = 63.\n99 mod 7 = 1 (98), inverse of 1 mod 7 = 1 → y1 = 1.\n77 mod 9 = 5 (72), inverse of 5 mod 9: 5·2=10≡1, so 2 → y2 = 2.\n63 mod 11 = 8 (55), inverse of 8 mod 11 = 7 → y3 = 7.\nn = 3·99·1 + 4·77·2 + 8·63·7 = 297 + 616 + 3528 = 4441. 4441 mod 693: 693·6 = 4158, 4441 - 4158 = 283. ✓\n\nGreat."
+        },
+        "long_context": {
+          "ttft_s": 6.361358999973163,
+          "elapsed_s": 20.133726799977012,
+          "client_decode_tps": 136.94086793118268,
+          "token_events": 1881,
+          "finish_reason": "stop",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 16406,
+            "prompt_ms": 6330.817,
+            "prompt_per_token_ms": 0.3858842496647568,
+            "prompt_per_second": 2591.450676903155,
+            "predicted_n": 1887,
+            "predicted_ms": 13772.016,
+            "predicted_per_token_ms": 7.302235418875927,
+            "predicted_per_second": 136.944366024553,
+            "draft_n": 999,
+            "draft_n_accepted": 888
+          },
+          "usage": {
+            "completion_tokens": 1887,
+            "prompt_tokens": 16406,
+            "total_tokens": 18293,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "output": "**Reference code: MAPLE-4726**\n\n**Field journal summary**\n\nThe journal runs 497 consecutive entries, stations 00000 through 00496, and every entry carries the same three fields: a wind speed, a shipment count, and a note that the crew logged battery, tide, and antenna readings. Wind climbs by exactly 1 km/h per station, from 0 at station 00000 up to 82 km/h, then resets to 0 — a repeating 83-station cycle that resets at stations 00083, 00166, 00249, 00332, and 00415. The shipment counter advances by 17 per station (0000, 0017, 0034, 0051, …), reaching 7905 at station 00465 before wrapping back to 0003 at station 00466 and continuing up to 0513 by station 00496. No entry is missing or out of order, and no station reports an anomaly, gap, or deviation in the battery, tide, or antenna readings. Overall the log is a perfectly regular, machine-generated record — two clean arithmetic sequences with no incident or exception noted anywhere.",
+          "reasoning": "The reference code is MAPLE-4726, stated in the first line.\n\nNow summarize the field journal in five sentences. Let me analyze the data patterns.\n\n- 497 stations, numbered 00000 to 00496.\n- Wind: cycles 0 to 82 km/h, then resets to 0. Period 83. Station 00083 wind 0, 00166 wind 0, 00249 wind 0, 00332 wind 0, 00415 wind 0. So wind = station mod 83.\n- Shipment: increments by 17 each station, mod 7920? Let's check: station 00465 shipment 7905, station 00466 shipment 0003. 7905 + 17 = 7922 → 7922 mod 7920 = 2? No, 0003. Hmm. Let's check: shipment = 17 * station mod something. 17*465 = 7905. 17*466 = 7922. Displayed 0003. So wrap at 7919? 7922 - 7919 = 3. Hmm, that's odd. Maybe wrap at 7920 with 4-digit display... Actually maybe the counter wraps at 7920 but displays 0003? Let's think: maybe it's mod 7919? Weird.\n\nAlternatively shipment increments by 17 but wraps when exceeding 7919... Let's check other wrap points. Actually let's verify: 17*466 = 7922. If mod 7920 → 2. Displayed 3. If mod 7919 → 3. Hmm.\n\nMaybe the shipment counter is a 4-digit odometer that wraps at 8000? 7922 mod 8000 = 7922, no.\n\nHmm, maybe the shipment isn't exactly 17*n. Let's check a few: station 00001: 0017 ✓. Station 00010: 0170 ✓. Station 00100: 1700 ✓. Station 00200: 3400 ✓. Station 00300: 5100 ✓. Station 00400: 6800 ✓. Station 00465: 7905 ✓. So 17n up to 465. Then 466 → 0003. 17*466 = 7922. 7922 - 7919 = 3. Hmm, or maybe the wrap is at 7920 and the display... Actually maybe the counter wraps modulo 7920 but the value 7920 would display as 0000, and 7921 → 0001, 7922 → 0002. Displayed 0003 though.\n\nLet me double check station 00466: \"shipment 0003\". Yes.\n\nHmm, maybe there's a different rule. Let's check subsequent: 00467: 0020 (3+17=20 ✓). 00468: 0037 ✓. 00475: 0156. 17*475 = 8075. 8075 - 7919 = 156 ✓. So consistent with mod 7919 offset... Actually let's compute: for n ≥ 466, shipment = 17n - 7919. Check n=496: 17*496 = 8432 - 7919 = 513 ✓. Yes! So the wrap is at 7919, i.e., values 0000-7918? Hmm, that's odd but whatever. Actually maybe it's a 4-digit counter that rolls over at 7920 but... whatever. Let me just say the shipment counter increments by 17 per station and wraps around after reaching ~7900 (at station 00466 it reset to 0003).\n\nActually, maybe simpler: the shipment counter is a 4-digit field that wraps modulo 7920... but the observed value suggests wrap at 7919. I'll just describe it as \"wraps back to a low value after station 00465 (7905), resuming at 0003.\"\n\nHmm, but maybe I should double-check whether the wrap is exactly at 7920 with an off-by-one. Let me reconsider: maybe the counter is 17n mod 7920 but the display... no. Let's just report the observation.\n\nActually, another thought: maybe the shipment counter wraps at 7920 but the sequence skips... no. Let's just describe.\n\n- Wind: 0-82 km/h repeating cycle of 83 stations, resetting at stations 83, 166, 249, 332, 415.\n- Every station logged battery, tide, and antenna readings — no gaps, no anomalies noted.\n- 497 entries total, stations 00000 through 00496.\n\nFive sentences summary. Let me write it.\n\nSentence 1: The journal contains 497 consecutive entries, stations 00000 through 00496, each with a wind speed, a shipment count, and a note that the crew logged battery, tide, and antenna readings.\n\nSentence 2: Wind speed rises by exactly 1 km/h per station from 0 at station 00000 up to 82 km/h, then resets to 0 — a repeating 83-station cycle that resets at stations 00083, 00166, 00249, 00332, and 00415.\n\nSentence 3: The shipment counter increases by 17 per station (0000, 0017, 0034, ...), reaching 7905 at station 00465 before wrapping back to 0003 at station 00466 and continuing to 0513 at station 00496.\n\nSentence 4: Every entry records the same three crew readings — battery, tide, and antenna — with no missing, skipped, or anomalous entries anywhere in the log.\n\nSentence 5: Nothing in the journal deviates from these two arithmetic patterns, so the log reads as a clean, machine-generated record with no incident or exception noted.\n\nGood."
+        }
+      },
+      "chat_initial_budget": {
+        "reasoning": {
+          "ttft_s": 0.2876744999666698,
+          "elapsed_s": 5.521438899973873,
+          "token_events": 768,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 56,
+            "prompt_ms": 177.281,
+            "prompt_per_token_ms": 3.1657321428571428,
+            "prompt_per_second": 315.8826947050163,
+            "predicted_n": 768,
+            "predicted_ms": 5233.502,
+            "predicted_per_token_ms": 6.8233402868318125,
+            "predicted_per_second": 146.55578616383445,
+            "draft_n": 414,
+            "draft_n_accepted": 353
+          },
+          "usage": {
+            "completion_tokens": 768,
+            "prompt_tokens": 56,
+            "total_tokens": 824,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "output": "",
+          "reasoning": "We have a 7-minute and an 11-minute hourglass. We need to measure exactly 15 minutes, starting with both hourglasses full (i.e., we start timing at time 0 when both are flipped/started).\n\nClassic approach: Start both at time 0. The 7 runs out at 7, flip it. The 11 runs out at 11, flip it. At 14, the 7 runs out again (7+7=14). At 14, flip the 11-minute glass — it has been running for 3 minutes (11 to 14), so it has 3 minutes of sand in the top... wait, let's think.\n\nAt time 11, the 11-minute glass empties. Flip it immediately: it now has 11 minutes of sand in top. At time 14, 3 minutes have elapsed, so 3 minutes worth of sand has flowed to the bottom; 8 minutes worth remains on top. If we flip it at 14, then the 3 minutes worth that's on the bottom is now on top, and it will run out in exactly 3 minutes → at time 17. That gives 17, not 15.\n\nAlternative: We want 15 = 11 + 4, or 15 = 7 + 8, or 15 = 4 + 11, or 15 = 7+7+1.\n\nHmm, 15 = 11 + 4. How to get 4? 11 - 7 = 4. So: start both at 0. At 7, the 7-glass empties; the 11-glass has 4 minutes left. At 11, the 11-glass empties — that's 11 minutes elapsed. Now flip the 7-glass? Hmm.\n\nBetter: 15 = 7 + 7 + 1? 1 minute = 11 - 2*... hmm.\n\nLet's think: 15 = 4 + 11 where 4 = 11 - 7. Start both at time 0. At t=7, 7-glass empties, 11-glass has 4 min left. At t=11, 11-glass empties (11 minutes measured). Now we need 4 more minutes. Flip the 11-glass at t=11 and... no.\n\nAlternative: at t=7, flip the 7-glass (restart it). At t=11, the 11-glass empties; the 7-glass has been running 4 minutes since t=7, so it has 3 minutes left. Hmm.\n\nLet's think about getting 4 minutes: at t=7 flip the 7-glass. At t=11 flip the 11-glass? Then 11-glass runs 11 to 22. Not helpful.\n\nApproach: 15 = 11 + 4 where 4 = time from t=7 to t=11. So: start both at 0. At t=11 the 11-glass empties — that's 11 minutes. Then we need 4 more. To get 4 more: at t=7 we flipped the 7-glass, so it would run out at 14. Hmm, that gives 3 more minutes at 14 → 14.\n\nAlternative"
+        },
+        "python": {
+          "ttft_s": 0.1776071999920532,
+          "elapsed_s": 5.611864099977538,
+          "token_events": 739,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 54,
+            "prompt_ms": 141.383,
+            "prompt_per_token_ms": 2.618203703703704,
+            "prompt_per_second": 381.94125177708776,
+            "predicted_n": 768,
+            "predicted_ms": 5433.959,
+            "predicted_per_token_ms": 7.084692307692308,
+            "predicted_per_second": 141.14939034321017,
+            "draft_n": 414,
+            "draft_n_accepted": 352
+          },
+          "usage": {
+            "completion_tokens": 768,
+            "prompt_tokens": 54,
+            "total_tokens": 822,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "output": "```python\nfrom typing import Iterable, List, Sequence, Tuple\n\nInterval = Tuple[float, float]\n\n\ndef",
+          "reasoning": "The user wants Python 3 code for `merge_intervals(intervals)` that merges overlapping or touching closed intervals. Support empty input, don't mutate caller's data. Include two assertions.\n\nLet me write clean code.\n\nKey points:\n- Closed intervals [a, b]. Touching means e.g. [1,3] and [3,5] → merge to [1,5].\n- Empty input → return empty list.\n- Don't mutate caller's data: build new lists of tuples (or lists) rather than modifying input. Also should not return references to input sublists — return new tuples.\n- Include two assertions — probably assertions demonstrating behavior, e.g. in a `__main__` block or doctest-like asserts. Let's include two assertions verifying merging and empty input.\n\nImplementation:\n\n```python\nfrom typing import Iterable, List, Sequence, Tuple\n\nNumber = float  # or int\n\ndef merge_intervals(intervals):\n    \"\"\"Return a new sorted list of merged closed intervals.\"\"\"\n    if not intervals:\n        return []\n    # normalize into tuples, avoiding aliasing caller's objects\n    normalized = sorted((start, end) for start, end in intervals)\n    merged = []\n    cur_start, cur_end = normalized[0]\n    for start, end in normalized[1:]:\n        if start <= cur_end:  # overlapping or touching\n            if end > cur_end:\n                cur_end = end\n        else:\n            merged.append((cur_start, cur_end))\n            cur_start, cur_end = start, end\n    merged.append((cur_start, cur_end))\n    return merged\n```\n\nNote: `sorted` on generator of tuples works. But if input contains lists, `sorted((start, end) for start, end in intervals)` creates new tuples — good, no mutation.\n\nEdge: intervals could be given as lists; unpacking works.\n\nAlso handle validation? Maybe assert start <= end. But requirement says \"Include two assertions\" — I'll include two assertions in a test/demo section. Maybe also an assertion inside the function? Let's keep two assertions in the demo block, clearly labeled.\n\nActually, maybe better: include two assertions as part of the code demonstrating correctness. I'll write:\n\n```python\nif __name__ == \"__main__\":\n    data = [[1, 3], [2, 6], [8, 10], [15, 18]]\n    snapshot = [list(iv) for iv in data]\n    assert merge_intervals(data) == [(1, 6), (8, 10), (15, 18)]\n    assert data == snapshot and merge_intervals([]) == []\n```\n\nThat's two assertions: one for merging, one for non-mutation + empty input. Good.\n\nLet me also mention complexity O(n log n).\n\nI'll present the code with brief explanation.\n\nAlso consider intervals with equal start: [1,4],[1,5] → sorted gives (1,4),(1,5); start=1 <= cur_end=4 → cur_end=5. Good.\n\nTouching: [1,3],[3,5] → start=3 <= 3 → merged (1,5). Good.\n\nNon-touching: [1,2],[4,5] → 4 > 2 → separate. Good.\n\nReturn type: list of tuples. Maybe mention that if you want lists, convert.\n\nWrite final answer."
+        },
+        "math": {
+          "ttft_s": 0.1560747000039555,
+          "elapsed_s": 5.158414800011087,
+          "token_events": 743,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 60,
+            "prompt_ms": 124.511,
+            "prompt_per_token_ms": 2.0751833333333334,
+            "prompt_per_second": 481.88513464673804,
+            "predicted_n": 768,
+            "predicted_ms": 5002.29,
+            "predicted_per_token_ms": 6.521890482398957,
+            "predicted_per_second": 153.3297749630669,
+            "draft_n": 391,
+            "draft_n_accepted": 375
+          },
+          "usage": {
+            "completion_tokens": 768,
+            "prompt_tokens": 60,
+            "total_tokens": 828,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "output": "## Setting Up\n\nWe need $n$ satisfying the system\n\n$$n \\equiv 3 \\pmod 7,\\qquad n \\equiv 4 \\pmod 9,\\qquad n \\equiv 8 \\pmod{11}.$$\n\nSince $7, 9, 11$ are pairwise coprime, the CRT",
+          "reasoning": "We need n ≡ 3 mod 7, n ≡ 4 mod 9, n ≡ 8 mod 11. Modulus 7·9·11 = 693.\n\nSolve: n ≡ 3 mod 7, n ≡ 4 mod 9.\n\nn = 9k + 4. 9k + 4 ≡ 3 mod 7 → 2k + 4 ≡ 3 mod 7 → 2k ≡ -1 ≡ 6 mod 7 → k ≡ 3 mod 7 (since 2·3=6). So k = 7m + 3, n = 9(7m+3)+4 = 63m + 31.\n\nNow n ≡ 8 mod 11: 63m + 31 ≡ 8 mod 11. 63 mod 11 = 8 (55+8). 31 mod 11 = 9. So 8m + 9 ≡ 8 mod 11 → 8m ≡ -1 ≡ 10 mod 11. Inverse of 8 mod 11: 8·7 = 56 = 55+1 ≡ 1, so inverse is 7. m ≡ 7·10 = 70 ≡ 70 - 66 = 4 mod 11. So m = 4: n = 63·4 + 31 = 252 + 31 = 283.\n\nCheck: 283 / 7 = 40·7 = 280, remainder 3 ✓. 283 / 9 = 31·9 = 279, remainder 4 ✓. 283 / 11 = 25·11 = 275, remainder 8 ✓.\n\nGeneral solution n ≡ 283 mod 693. Smallest positive: 283.\n\nLet me also show CRT formula approach as verification.\n\nCRT: M = 693, M1 = 99, M2 = 77, M3 = 63.\n99 mod 7 = 1 (98), inverse of 1 mod 7 = 1 → y1 = 1.\n77 mod 9 = 5 (72), inverse of 5 mod 9: 5·2=10≡1, so 2 → y2 = 2.\n63 mod 11 = 8 (55), inverse of 8 mod 11 = 7 → y3 = 7.\nn = 3·99·1 + 4·77·2 + 8·63·7 = 297 + 616 + 3528 = 4441. 4441 mod 693: 693·6 = 4158, 4441 - 4158 = 283. ✓\n\nGreat."
+        },
+        "long_context": {
+          "ttft_s": 6.313931800017599,
+          "elapsed_s": 10.021005999995396,
+          "token_events": 510,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 16406,
+            "prompt_ms": 6285.329,
+            "prompt_per_token_ms": 0.3831116055101792,
+            "prompt_per_second": 2610.2054482748636,
+            "predicted_n": 512,
+            "predicted_ms": 3706.838,
+            "predicted_per_token_ms": 7.254086105675147,
+            "predicted_per_second": 137.853340232295,
+            "draft_n": 270,
+            "draft_n_accepted": 241
+          },
+          "usage": {
+            "completion_tokens": 512,
+            "prompt_tokens": 16406,
+            "total_tokens": 16918,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "output": "",
+          "reasoning": "The reference code is MAPLE-4726, stated in the first line.\n\nNow summarize the field journal in five sentences. Let me analyze the data patterns.\n\n- 497 stations, numbered 00000 to 00496.\n- Wind: cycles 0 to 82 km/h, then resets to 0. Period 83. Station 00083 wind 0, 00166 wind 0, 00249 wind 0, 00332 wind 0, 00415 wind 0. So wind = station mod 83.\n- Shipment: increments by 17 each station, mod 7920? Let's check: station 00465 shipment 7905, station 00466 shipment 0003. 7905 + 17 = 7922 → 7922 mod 7920 = 2? No, 0003. Hmm. Let's check: shipment = 17 * station mod something. 17*465 = 7905. 17*466 = 7922. Displayed 0003. So wrap at 7919? 7922 - 7919 = 3. Hmm, that's odd. Maybe wrap at 7920 with 4-digit display... Actually maybe the counter wraps at 7920 but displays 0003? Let's think: maybe it's mod 7919? Weird.\n\nAlternatively shipment increments by 17 but wraps when exceeding 7919... Let's check other wrap points. Actually let's verify: 17*466 = 7922. If mod 7920 → 2. Displayed 3. If mod 7919 → 3. Hmm.\n\nMaybe the shipment counter is a 4-digit odometer that wraps at 8000? 7922 mod 8000 = 7922, no.\n\nHmm, maybe the shipment isn't exactly 17*n. Let's check a few: station 00001: 0017"
+        }
+      },
+      "matched_chat": {
+        "prompt-1024": {
+          "ttft_s": 0.563624800008256,
+          "elapsed_s": 1.2560369000420906,
+          "client_decode_tps": 137.20153070022585,
+          "token_events": 95,
+          "finish_reason": "length",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 1046,
+            "prompt_ms": 490.205,
+            "prompt_per_token_ms": 0.4686472275334608,
+            "prompt_per_second": 2133.8011648188003,
+            "predicted_n": 96,
+            "predicted_ms": 692.45,
+            "predicted_per_token_ms": 7.288947368421053,
+            "predicted_per_second": 137.19402122896958,
+            "draft_n": 49,
+            "draft_n_accepted": 45
+          },
+          "usage": {
+            "completion_tokens": 96,
+            "prompt_tokens": 1046,
+            "total_tokens": 1142,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "output": "**Reference code: MAPLE-4726**\n\n",
+          "reasoning": "The reference code is MAPLE-4726. Then summarize in five sentences.\n\nLet me note the pattern: wind increases by 1 km/h per station, shipment increases by 17 per station. Stations 00000–00029, 30 stations. Shipments 0000 to 0493.\n\nFive sentences summary."
+        },
+        "prompt-4096": {
+          "ttft_s": 1.6210284999688156,
+          "elapsed_s": 2.28735629998846,
+          "client_decode_tps": 142.57246958208748,
+          "token_events": 96,
+          "finish_reason": "length",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 4118,
+            "prompt_ms": 1618.952,
+            "prompt_per_token_ms": 0.3931403593977659,
+            "prompt_per_second": 2543.6208114879255,
+            "predicted_n": 96,
+            "predicted_ms": 666.293,
+            "predicted_per_token_ms": 7.01361052631579,
+            "predicted_per_second": 142.57991604294207,
+            "draft_n": 51,
+            "draft_n_accepted": 44
+          },
+          "usage": {
+            "completion_tokens": 96,
+            "prompt_tokens": 4118,
+            "total_tokens": 4214,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "output": "",
+          "reasoning": "The user asks for the reference code, then a five-sentence summary. The code is MAPLE-4726.\n\nLet me summarize the journal: stations 00000 through 00123 (truncated at station 00123, wind 40). Wind cycles 0–82 then resets to 0 at station 83, period 83. Shipment increments by 17 each station"
+        },
+        "prompt-8192": {
+          "ttft_s": 3.126703699992504,
+          "elapsed_s": 3.8242517999606207,
+          "client_decode_tps": 136.1913250202276,
+          "token_events": 96,
+          "finish_reason": "length",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 8214,
+            "prompt_ms": 3124.195,
+            "prompt_per_token_ms": 0.3803500121743365,
+            "prompt_per_second": 2629.1572709129873,
+            "predicted_n": 96,
+            "predicted_ms": 697.468,
+            "predicted_per_token_ms": 7.341768421052631,
+            "predicted_per_second": 136.2069657676051,
+            "draft_n": 51,
+            "draft_n_accepted": 43
+          },
+          "usage": {
+            "completion_tokens": 96,
+            "prompt_tokens": 8214,
+            "total_tokens": 8310,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "output": "",
+          "reasoning": "The reference code is MAPLE-4726. Then summarize in five sentences.\n\nLet me note the patterns: stations 00000–00247 (248 entries, though last one truncated). Wind cycles 0–82 km/h then resets to 0 (period 83). Shipment increments by 17 each station: 17*n. Station 00247: 17*"
+        },
+        "prompt-16384": {
+          "ttft_s": 6.368256399990059,
+          "elapsed_s": 7.094788799993694,
+          "client_decode_tps": 130.7581052125477,
+          "token_events": 95,
+          "finish_reason": "length",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 16406,
+            "prompt_ms": 6364.428,
+            "prompt_per_token_ms": 0.3879329513592588,
+            "prompt_per_second": 2577.765040314699,
+            "predicted_n": 96,
+            "predicted_ms": 726.277,
+            "predicted_per_token_ms": 7.64502105263158,
+            "predicted_per_second": 130.8040871458135,
+            "draft_n": 51,
+            "draft_n_accepted": 43
+          },
+          "usage": {
+            "completion_tokens": 96,
+            "prompt_tokens": 16406,
+            "total_tokens": 16502,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "output": "",
+          "reasoning": "The reference code is MAPLE-4726, stated in the first line.\n\nNow summarize the field journal in five sentences. Let me analyze the data patterns.\n\n- 497 stations, numbered 00000 to 00496.\n- Wind: cycles 0 to 82 km/h, then resets to 0. Period 83. Station 00083 wind 0, 0"
+        },
+        "prompt-32768": {
+          "ttft_s": 13.240012599970214,
+          "elapsed_s": 13.986187700007576,
+          "client_decode_tps": 127.3159610864034,
+          "token_events": 96,
+          "finish_reason": "length",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 32662,
+            "prompt_ms": 13224.496,
+            "prompt_per_token_ms": 0.4048893515400159,
+            "prompt_per_second": 2469.8105697184983,
+            "predicted_n": 96,
+            "predicted_ms": 745.713,
+            "predicted_per_token_ms": 7.849610526315789,
+            "predicted_per_second": 127.39485566162854,
+            "draft_n": 51,
+            "draft_n_accepted": 44
+          },
+          "usage": {
+            "completion_tokens": 96,
+            "prompt_tokens": 32662,
+            "total_tokens": 32758,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "output": "",
+          "reasoning": "The reference code is MAPLE-4726. Then summarize in five sentences.\n\nLet me note the patterns: stations 00000 onward, wind increments 1 km/h per station, wrapping at 82 back to 0 (period 83). Shipment increments 17 per station, wrapping at 8000 (mod 8000). Station 00465 shipment 7905,"
+        }
+      }
+    },
+    "mtp_off": {
+      "config": {
+        "host": "127.0.0.1",
+        "port": 8000,
+        "alias": "qwen4-35b-a3b-ud-iq4-xs",
+        "context": 32768,
+        "batch": 1024,
+        "ubatch": 256,
+        "threads": 8,
+        "gpu_layers": 99,
+        "cpu_expert_layers": 0,
+        "flash_attention": "on",
+        "cache_k": "q8_0",
+        "cache_v": "q8_0",
+        "mtp_depth": 0,
+        "api_key_file": null,
+        "min_free_vram_mib": 1024
+      },
+      "rows": [
+        {
+          "ttft_s": 1.7933334999834187,
+          "elapsed_s": 2.899860200006515,
+          "token_events": 128,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 4096,
+            "prompt_ms": 1778.436,
+            "prompt_per_token_ms": 0.4341884765625,
+            "prompt_per_second": 2303.1472597270863,
+            "predicted_n": 128,
+            "predicted_ms": 1106.316,
+            "predicted_per_token_ms": 8.711149606299212,
+            "predicted_per_second": 114.79541107603974
+          },
+          "usage": {},
+          "output": "\nThe reference code for the Aurora relay is MAPLE-4726. The field journal records sequential station entries from Station 00000 through Station 00123. Each entry lists a station number, a wind speed in km/h, a shipment number, and crew-logged battery, tide, and antenna readings. Wind speeds increase by 1 km/h per station from 0 to 82 km/h, then reset to 0 km/h at Station 00083 and rise again to 40 km/h by Station 00123. Shipment numbers increase",
+          "reasoning": "",
+          "workload": 4096,
+          "requested_prompt_tokens": 4096,
+          "telemetry": {
+            "cpu_pct": {
+              "min": 0.0,
+              "max": 68.7,
+              "mean": 37.99
+            },
+            "system_ram_used_mib": {
+              "min": 30364.45,
+              "max": 31003.82,
+              "mean": 30796.23
+            },
+            "process_rss_mib": {
+              "min": 19259.5,
+              "max": 19843.29,
+              "mean": 19684.39
+            },
+            "dedicated_gpu_mib": {
+              "min": 19957.0,
+              "max": 19989.0,
+              "mean": 19985.0
+            },
+            "free_gpu_mib": {
+              "min": 4334.0,
+              "max": 4366.0,
+              "mean": 4338.0
+            },
+            "gpu_util_pct": {
+              "min": 1.0,
+              "max": 100.0,
+              "mean": 81.62
+            },
+            "gpu_temp_c": {
+              "min": 60.0,
+              "max": 71.0,
+              "mean": 66.62
+            },
+            "gpu_power_w": {
+              "min": 52.32,
+              "max": 355.88,
+              "mean": 209.96
+            },
+            "process_shared_gpu_mib": {
+              "min": 94.0,
+              "max": 94.0,
+              "mean": 94.0
+            },
+            "process_dedicated_gpu_mib": {
+              "min": 19565.7,
+              "max": 19597.7,
+              "mean": 19593.7
+            }
+          }
+        }
+      ],
+      "load_seconds": 7.555,
+      "server_log": "C:\\Dev\\Qwen4\\logs\\server-20261212-124816-279.err.log"
+    },
+    "mtp_depth_2": {
+      "config": {
+        "host": "127.0.0.1",
+        "port": 8000,
+        "alias": "qwen4-35b-a3b-ud-iq4-xs",
+        "context": 32768,
+        "batch": 1024,
+        "ubatch": 256,
+        "threads": 8,
+        "gpu_layers": 99,
+        "cpu_expert_layers": 0,
+        "flash_attention": "on",
+        "cache_k": "q8_0",
+        "cache_v": "q8_0",
+        "mtp_depth": 2,
+        "api_key_file": null,
+        "min_free_vram_mib": 1024
+      },
+      "rows": [
+        {
+          "ttft_s": 1.7554560999851674,
+          "elapsed_s": 2.6450497999903746,
+          "token_events": 128,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 4096,
+            "prompt_ms": 1753.377,
+            "prompt_per_token_ms": 0.428070556640625,
+            "prompt_per_second": 2336.0634934757327,
+            "predicted_n": 128,
+            "predicted_ms": 889.353,
+            "predicted_per_token_ms": 7.0027795275590545,
+            "predicted_per_second": 142.8004403200979,
+            "draft_n": 108,
+            "draft_n_accepted": 72
+          },
+          "usage": {},
+          "output": "\nThe reference code for the Aurora relay is MAPLE-4726. This can be identified as the code stated in the field journal entry. The field journal describes a sequence of station logs, each recording wind speed, shipment number, and crew readings. The logs begin at Station 00000 and continue through Station 00123. Wind speed increases by 1 km/h per station until it reaches 82 km/h at Station 00082, then resets to 0 km/h at Station 00083 and increases again. Shipment numbers increase by 1",
+          "reasoning": "",
+          "workload": 4096,
+          "requested_prompt_tokens": 4096,
+          "telemetry": {
+            "cpu_pct": {
+              "min": 0.0,
+              "max": 61.5,
+              "mean": 40.6
+            },
+            "system_ram_used_mib": {
+              "min": 30088.0,
+              "max": 30752.77,
+              "mean": 30546.89
+            },
+            "process_rss_mib": {
+              "min": 19844.41,
+              "max": 20502.24,
+              "mean": 20298.9
+            },
+            "dedicated_gpu_mib": {
+              "min": 20685.0,
+              "max": 20763.0,
+              "mean": 20735.0
+            },
+            "free_gpu_mib": {
+              "min": 3560.0,
+              "max": 3638.0,
+              "mean": 3588.0
+            },
+            "gpu_util_pct": {
+              "min": 1.0,
+              "max": 99.0,
+              "mean": 80.14
+            },
+            "gpu_temp_c": {
+              "min": 60.0,
+              "max": 70.0,
+              "mean": 65.86
+            },
+            "gpu_power_w": {
+              "min": 65.75,
+              "max": 345.23,
+              "mean": 213.01
+            },
+            "process_shared_gpu_mib": {
+              "min": 146.0,
+              "max": 214.14,
+              "mean": 156.31
+            },
+            "process_dedicated_gpu_mib": {
+              "min": 20293.81,
+              "max": 20371.82,
+              "mean": 20343.81
+            }
+          }
+        },
+        {
+          "ttft_s": 5.992937400005758,
+          "elapsed_s": 6.886688300000969,
+          "token_events": 128,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 16384,
+            "prompt_ms": 5977.631,
+            "prompt_per_token_ms": 0.36484564208984377,
+            "prompt_per_second": 2740.885143295061,
+            "predicted_n": 128,
+            "predicted_ms": 893.218,
+            "predicted_per_token_ms": 7.033212598425196,
+            "predicted_per_second": 142.18253550644974,
+            "draft_n": 109,
+            "draft_n_accepted": 72
+          },
+          "usage": {},
+          "output": "\n\nAnswer\n\nMAPLE-4726\n\nThe field journal records station readings for the Aurora relay.\nThe reference code for the Aurora relay is MAPLE-4726.\nEach station entry lists a station number, wind speed in km/h, shipment number, and crew-logged readings.\nThe crew logged battery, tide, and antenna readings at each station.\nThe wind speed cycles from 0 km/h to 82 km/h and then repeats.\nThe shipment number increases by 17 for each station and resets after reaching 7999.\nThe journal ends at Station 0",
+          "reasoning": "",
+          "workload": 16384,
+          "requested_prompt_tokens": 16384,
+          "telemetry": {
+            "cpu_pct": {
+              "min": 0.0,
+              "max": 69.6,
+              "mean": 53.01
+            },
+            "system_ram_used_mib": {
+              "min": 30626.49,
+              "max": 30822.45,
+              "mean": 30685.51
+            },
+            "process_rss_mib": {
+              "min": 20374.38,
+              "max": 20538.76,
+              "mean": 20409.52
+            },
+            "dedicated_gpu_mib": {
+              "min": 20759.0,
+              "max": 20763.0,
+              "mean": 20762.53
+            },
+            "free_gpu_mib": {
+              "min": 3560.0,
+              "max": 3564.0,
+              "mean": 3560.47
+            },
+            "gpu_util_pct": {
+              "min": 87.0,
+              "max": 98.0,
+              "mean": 96.18
+            },
+            "gpu_temp_c": {
+              "min": 70.0,
+              "max": 73.0,
+              "mean": 71.76
+            },
+            "gpu_power_w": {
+              "min": 328.38,
+              "max": 369.31,
+              "mean": 362.12
+            },
+            "process_shared_gpu_mib": {
+              "min": 148.0,
+              "max": 148.0,
+              "mean": 148.0
+            },
+            "process_dedicated_gpu_mib": {
+              "min": 20371.82,
+              "max": 20371.82,
+              "mean": 20371.82
+            }
+          }
+        }
+      ],
+      "load_seconds": 7.911,
+      "server_log": "C:\\Dev\\Qwen4\\logs\\server-20261212-124827-397.err.log"
+    },
+    "f16_flash_on": {
+      "config": {
+        "host": "127.0.0.1",
+        "port": 8000,
+        "alias": "qwen4-35b-a3b-ud-iq4-xs",
+        "context": 32768,
+        "batch": 1024,
+        "ubatch": 256,
+        "threads": 8,
+        "gpu_layers": 99,
+        "cpu_expert_layers": 0,
+        "flash_attention": "on",
+        "cache_k": "f16",
+        "cache_v": "f16",
+        "mtp_depth": 1,
+        "api_key_file": null,
+        "min_free_vram_mib": 1024
+      },
+      "rows": [
+        {
+          "ttft_s": 1.7391194000374526,
+          "elapsed_s": 2.6591110000154004,
+          "token_events": 128,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 4096,
+            "prompt_ms": 1735.31,
+            "prompt_per_token_ms": 0.42365966796875,
+            "prompt_per_second": 2360.385176135676,
+            "predicted_n": 128,
+            "predicted_ms": 919.723,
+            "predicted_per_token_ms": 7.241913385826772,
+            "predicted_per_second": 138.08505386948028,
+            "draft_n": 71,
+            "draft_n_accepted": 56
+          },
+          "usage": {},
+          "output": "\nThis question is possible because the source text explicitly states \"The reference code for the Aurora relay is MAPLE-4726.\" Another task requiring inference about the relay's purpose would not be answerable. The answer is MAPLE-4726. The field journal records station-by-station wind speeds, shipment numbers, and crew logs for battery, tide, and antenna readings across stations 00000 through 00123. Wind speeds cycle from 0 to 82 km/h, then reset and climb again from 0 to 40 km/h. Shipment numbers increase by",
+          "reasoning": "",
+          "workload": 4096,
+          "requested_prompt_tokens": 4096,
+          "telemetry": {
+            "cpu_pct": {
+              "min": 0.0,
+              "max": 60.9,
+              "mean": 40.64
+            },
+            "system_ram_used_mib": {
+              "min": 30010.73,
+              "max": 30667.41,
+              "mean": 30467.44
+            },
+            "process_rss_mib": {
+              "min": 19839.32,
+              "max": 20490.05,
+              "mean": 20293.98
+            },
+            "dedicated_gpu_mib": {
+              "min": 20991.0,
+              "max": 21073.0,
+              "mean": 21044.43
+            },
+            "free_gpu_mib": {
+              "min": 3250.0,
+              "max": 3332.0,
+              "mean": 3278.57
+            },
+            "gpu_util_pct": {
+              "min": 0.0,
+              "max": 98.0,
+              "mean": 73.71
+            },
+            "gpu_temp_c": {
+              "min": 61.0,
+              "max": 71.0,
+              "mean": 67.29
+            },
+            "gpu_power_w": {
+              "min": 74.31,
+              "max": 359.31,
+              "mean": 216.09
+            },
+            "process_shared_gpu_mib": {
+              "min": 146.0,
+              "max": 146.0,
+              "mean": 146.0
+            },
+            "process_dedicated_gpu_mib": {
+              "min": 20603.82,
+              "max": 20681.82,
+              "mean": 20653.82
+            }
+          }
+        }
+      ],
+      "load_seconds": 7.95,
+      "server_log": "C:\\Dev\\Qwen4\\logs\\server-20261212-124845-487.err.log"
+    },
+    "f16_flash_off": {
+      "config": {
+        "host": "127.0.0.1",
+        "port": 8000,
+        "alias": "qwen4-35b-a3b-ud-iq4-xs",
+        "context": 32768,
+        "batch": 1024,
+        "ubatch": 256,
+        "threads": 8,
+        "gpu_layers": 99,
+        "cpu_expert_layers": 0,
+        "flash_attention": "off",
+        "cache_k": "f16",
+        "cache_v": "f16",
+        "mtp_depth": 0,
+        "api_key_file": null,
+        "min_free_vram_mib": 1024
+      },
+      "rows": [
+        {
+          "ttft_s": 1.552115100028459,
+          "elapsed_s": 2.6996754000429064,
+          "token_events": 128,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 4096,
+            "prompt_ms": 1550.14,
+            "prompt_per_token_ms": 0.3784521484375,
+            "prompt_per_second": 2642.3419820145277,
+            "predicted_n": 128,
+            "predicted_ms": 1147.348,
+            "predicted_per_token_ms": 9.03423622047244,
+            "predicted_per_second": 110.69004347416825
+          },
+          "usage": {},
+          "output": "\n\nThe reference code for the Aurora relay is MAPLE-4726.\nThe field journal records sequential station entries from Station 00000 through Station 00123.\nEach entry lists a wind speed in km/h, a shipment number, and a note that the crew logged battery, tide, and antenna readings.\nThe wind speed increases by 1 km/h per station until it reaches 82 km/h at Station 00082, then resets to 0 km/h at Station 00083 and rises again.\nThe shipment number increases by 1",
+          "reasoning": "",
+          "workload": 4096,
+          "requested_prompt_tokens": 4096,
+          "telemetry": {
+            "cpu_pct": {
+              "min": 0.0,
+              "max": 58.9,
+              "mean": 36.84
+            },
+            "system_ram_used_mib": {
+              "min": 29425.6,
+              "max": 30002.06,
+              "mean": 29849.48
+            },
+            "process_rss_mib": {
+              "min": 19237.96,
+              "max": 19807.05,
+              "mean": 19657.47
+            },
+            "dedicated_gpu_mib": {
+              "min": 20786.0,
+              "max": 20834.0,
+              "mean": 20822.29
+            },
+            "free_gpu_mib": {
+              "min": 3489.0,
+              "max": 3537.0,
+              "mean": 3500.71
+            },
+            "gpu_util_pct": {
+              "min": 0.0,
+              "max": 98.0,
+              "mean": 67.43
+            },
+            "gpu_temp_c": {
+              "min": 62.0,
+              "max": 70.0,
+              "mean": 67.43
+            },
+            "gpu_power_w": {
+              "min": 116.31,
+              "max": 367.22,
+              "mean": 258.56
+            },
+            "process_shared_gpu_mib": {
+              "min": 94.0,
+              "max": 94.0,
+              "mean": 94.0
+            },
+            "process_dedicated_gpu_mib": {
+              "min": 20389.71,
+              "max": 20437.71,
+              "mean": 20426.0
+            }
+          }
+        }
+      ],
+      "load_seconds": 7.962,
+      "server_log": "C:\\Dev\\Qwen4\\logs\\server-20261212-124856-714.err.log"
+    },
+    "f16_flash_on_ar": {
+      "config": {
+        "host": "127.0.0.1",
+        "port": 8000,
+        "alias": "qwen4-35b-a3b-ud-iq4-xs",
+        "context": 32768,
+        "batch": 1024,
+        "ubatch": 256,
+        "threads": 8,
+        "gpu_layers": 99,
+        "cpu_expert_layers": 0,
+        "flash_attention": "on",
+        "cache_k": "f16",
+        "cache_v": "f16",
+        "mtp_depth": 0,
+        "api_key_file": null,
+        "min_free_vram_mib": 1024
+      },
+      "rows": [
+        {
+          "ttft_s": 1.6474086999660358,
+          "elapsed_s": 2.7324007999850437,
+          "token_events": 128,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 4096,
+            "prompt_ms": 1645.045,
+            "prompt_per_token_ms": 0.401622314453125,
+            "prompt_per_second": 2489.901492056448,
+            "predicted_n": 128,
+            "predicted_ms": 1084.877,
+            "predicted_per_token_ms": 8.542338582677164,
+            "predicted_per_second": 117.06396208971157
+          },
+          "usage": {},
+          "output": "\nMAPLE-4726. The Aurora relay field journal records sequential station logs from Station 00000 through Station 00123. Each entry lists wind speed in km/h, a cumulative shipment number, and crew readings for battery, tide, and antenna. Wind speed increases by 1 km/h per station until Station 00082, then resets to 0 km/h at Station 00083 and rises again. Shipment numbers increase by 17 per station, starting at 0000 and reaching 2074 at Station 00",
+          "reasoning": "",
+          "workload": 4096,
+          "requested_prompt_tokens": 4096,
+          "telemetry": {
+            "cpu_pct": {
+              "min": 0.0,
+              "max": 64.7,
+              "mean": 42.04
+            },
+            "system_ram_used_mib": {
+              "min": 29431.71,
+              "max": 30041.05,
+              "mean": 29860.8
+            },
+            "process_rss_mib": {
+              "min": 19253.9,
+              "max": 19848.27,
+              "mean": 19683.8
+            },
+            "dedicated_gpu_mib": {
+              "min": 20280.0,
+              "max": 20312.0,
+              "mean": 20307.43
+            },
+            "free_gpu_mib": {
+              "min": 4011.0,
+              "max": 4043.0,
+              "mean": 4015.57
+            },
+            "gpu_util_pct": {
+              "min": 0.0,
+              "max": 98.0,
+              "mean": 81.43
+            },
+            "gpu_temp_c": {
+              "min": 60.0,
+              "max": 70.0,
+              "mean": 65.29
+            },
+            "gpu_power_w": {
+              "min": 76.19,
+              "max": 346.97,
+              "mean": 209.29
+            },
+            "process_shared_gpu_mib": {
+              "min": 94.0,
+              "max": 94.0,
+              "mean": 94.0
+            },
+            "process_dedicated_gpu_mib": {
+              "min": 19885.71,
+              "max": 19917.71,
+              "mean": 19913.14
+            }
+          }
+        }
+      ],
+      "load_seconds": 8.82,
+      "server_log": "C:\\Dev\\Qwen4\\logs\\server-20261212-124908-016.err.log"
+    },
+    "hybrid": {
+      "config": {
+        "host": "127.0.0.1",
+        "port": 8000,
+        "alias": "qwen4-35b-a3b-ud-iq4-xs",
+        "context": 32768,
+        "batch": 1024,
+        "ubatch": 256,
+        "threads": 8,
+        "gpu_layers": 99,
+        "cpu_expert_layers": 4,
+        "flash_attention": "on",
+        "cache_k": "q8_0",
+        "cache_v": "q8_0",
+        "mtp_depth": 1,
+        "api_key_file": null,
+        "min_free_vram_mib": 1024
+      },
+      "rows": [
+        {
+          "ttft_s": 3.280220999964513,
+          "elapsed_s": 4.376686899980996,
+          "token_events": 128,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 4096,
+            "prompt_ms": 3265.276,
+            "prompt_per_token_ms": 0.7971865234375,
+            "prompt_per_second": 1254.4115719467513,
+            "predicted_n": 128,
+            "predicted_ms": 1096.076,
+            "predicted_per_token_ms": 8.63051968503937,
+            "predicted_per_second": 115.86787777489882,
+            "draft_n": 66,
+            "draft_n_accepted": 61
+          },
+          "usage": {},
+          "output": "\n\nThe reference code for the Aurora relay is MAPLE-4726.\nThe field journal records sequential station logs from Station 00000 through Station 00123.\nEach entry lists a station number, a wind speed in km/h, a shipment number, and a note that the crew logged battery, tide, and antenna readings.\nThe wind speed increases by 1 km/h per station until it reaches 82 km/h at Station 00082, then resets to 0 km/h at Station 00083 and rises again.\nThe shipment number",
+          "reasoning": "",
+          "workload": 4096,
+          "requested_prompt_tokens": 4096,
+          "telemetry": {
+            "cpu_pct": {
+              "min": 0.0,
+              "max": 69.2,
+              "mean": 53.13
+            },
+            "system_ram_used_mib": {
+              "min": 28460.24,
+              "max": 30302.44,
+              "mean": 29772.6
+            },
+            "process_rss_mib": {
+              "min": 18279.0,
+              "max": 20128.5,
+              "mean": 19599.69
+            },
+            "dedicated_gpu_mib": {
+              "min": 19081.0,
+              "max": 19164.0,
+              "mean": 19134.45
+            },
+            "free_gpu_mib": {
+              "min": 5159.0,
+              "max": 5242.0,
+              "mean": 5188.55
+            },
+            "gpu_util_pct": {
+              "min": 0.0,
+              "max": 88.0,
+              "mean": 56.91
+            },
+            "gpu_temp_c": {
+              "min": 58.0,
+              "max": 68.0,
+              "mean": 64.0
+            },
+            "gpu_power_w": {
+              "min": 30.93,
+              "max": 293.63,
+              "mean": 184.6
+            },
+            "process_shared_gpu_mib": {
+              "min": 146.0,
+              "max": 146.0,
+              "mean": 146.0
+            },
+            "process_dedicated_gpu_mib": {
+              "min": 18685.8,
+              "max": 18769.8,
+              "mean": 18739.98
+            }
+          }
+        }
+      ],
+      "load_seconds": 8.019,
+      "server_log": "C:\\Dev\\Qwen4\\logs\\server-20261212-124920-197.err.log"
+    },
+    "64k": {
+      "config": {
+        "host": "127.0.0.1",
+        "port": 8000,
+        "alias": "qwen4-35b-a3b-ud-iq4-xs",
+        "context": 65536,
+        "batch": 1024,
+        "ubatch": 256,
+        "threads": 8,
+        "gpu_layers": 99,
+        "cpu_expert_layers": 0,
+        "flash_attention": "on",
+        "cache_k": "q8_0",
+        "cache_v": "q8_0",
+        "mtp_depth": 1,
+        "api_key_file": null,
+        "min_free_vram_mib": 1024
+      },
+      "rows": [
+        {
+          "ttft_s": 26.3230254999944,
+          "elapsed_s": 27.51474200002849,
+          "token_events": 128,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 65408,
+            "prompt_ms": 26284.997,
+            "prompt_per_token_ms": 0.40186211166829744,
+            "prompt_per_second": 2488.4157300835914,
+            "predicted_n": 128,
+            "predicted_ms": 1189.661,
+            "predicted_per_token_ms": 9.367409448818899,
+            "predicted_per_second": 106.75310025292919,
+            "draft_n": 69,
+            "draft_n_accepted": 57
+          },
+          "usage": {},
+          "output": "\nThe reference code for the Aurora relay is MAPLE-4726. The field journal records sequential station logs from Station 00000 through Station 01987. Each entry lists a wind speed in km/h, a shipment number, and crew readings for battery, tide, and antenna. Wind speeds cycle from 0 to 82 km/h before resetting to 0. Shipment numbers increment by 17 per station, resetting after 7905 to 0003. Crew logged battery, tide, and antenna readings at every station. The reference code for the Aurora",
+          "reasoning": "",
+          "workload": 65536,
+          "requested_prompt_tokens": 65408,
+          "telemetry": {
+            "cpu_pct": {
+              "min": 0.0,
+              "max": 63.5,
+              "mean": 51.89
+            },
+            "system_ram_used_mib": {
+              "min": 30003.56,
+              "max": 30680.78,
+              "mean": 30479.93
+            },
+            "process_rss_mib": {
+              "min": 19865.0,
+              "max": 20559.65,
+              "mean": 20352.22
+            },
+            "dedicated_gpu_mib": {
+              "min": 21305.0,
+              "max": 21392.0,
+              "mean": 21366.81
+            },
+            "free_gpu_mib": {
+              "min": 2931.0,
+              "max": 3018.0,
+              "mean": 2956.19
+            },
+            "gpu_util_pct": {
+              "min": 1.0,
+              "max": 99.0,
+              "mean": 95.57
+            },
+            "gpu_temp_c": {
+              "min": 59.0,
+              "max": 76.0,
+              "mean": 72.71
+            },
+            "gpu_power_w": {
+              "min": 87.71,
+              "max": 369.03,
+              "mean": 352.13
+            },
+            "process_shared_gpu_mib": {
+              "min": 122.0,
+              "max": 154.0,
+              "mean": 153.53
+            },
+            "process_dedicated_gpu_mib": {
+              "min": 20731.77,
+              "max": 21009.83,
+              "mean": 20981.89
+            }
+          }
+        }
+      ],
+      "load_seconds": 7.554,
+      "server_log": "C:\\Dev\\Qwen4\\logs\\server-20261212-124933-245.err.log",
+      "matched_chat": {
+        "prompt-65536": {
+          "ttft_s": 27.23700700001791,
+          "elapsed_s": 28.110352399991825,
+          "client_decode_tps": 108.77712300635872,
+          "token_events": 96,
+          "finish_reason": "length",
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 65430,
+            "prompt_ms": 27214.243,
+            "prompt_per_token_ms": 0.41592913036833257,
+            "prompt_per_second": 2404.255742112687,
+            "predicted_n": 96,
+            "predicted_ms": 872.532,
+            "predicted_per_token_ms": 9.184547368421054,
+            "predicted_per_second": 108.87852823735977,
+            "draft_n": 50,
+            "draft_n_accepted": 44
+          },
+          "usage": {
+            "completion_tokens": 96,
+            "prompt_tokens": 65430,
+            "total_tokens": 65526,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "output": "",
+          "reasoning": "The reference code is MAPLE-4726, stated at the beginning.\n\nNow summarize the field journal in five sentences. Let me note the patterns: 1988 station entries (00000 to 01987). Wind cycles 0–82 km/h then wraps to 0 (period 83). Shipment increments by 17 each station, wrapping at 8000 (mod 80"
+        }
+      }
+    }
+  },
+  "run_dir": "benchmarks\\20261212-124708",
+  "llama_bench": {
+    "runs": [
+      {
+        "build_commit": "1579b0254",
+        "build_number": 12977,
+        "cpu_info": "AMD Ryzen 7 7800X3D 8-Core Processor           ",
+        "gpu_info": "NVIDIA GeForce RTX 3090",
+        "backends": "CUDA",
+        "model_filename": "C:\\Dev\\Qwen4\\models\\UD-IQ4_XS\\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+        "model_type": "qwen4exp 35B.A3B IQ4_XS - 4.25 bpw",
+        "model_size": 32025533952,
+        "model_n_params": 56376690560,
+        "n_batch": 1024,
+        "n_ubatch": 256,
+        "n_threads": 8,
+        "cpu_mask": "0x0",
+        "cpu_strict": false,
+        "poll": 50,
+        "type_k": "q8_0",
+        "type_v": "q8_0",
+        "n_gpu_layers": 99,
+        "n_cpu_moe": 0,
+        "split_mode": "layer",
+        "main_gpu": 0,
+        "no_kv_offload": false,
+        "flash_attn": 1,
+        "devices": "CUDA0",
+        "tensor_split": "0.00",
+        "tensor_buft_overrides": "per_layer_token_embd=CPU",
+        "load_mode": "mmap",
+        "lazy_mode": "on",
+        "embeddings": false,
+        "no_op_offload": 0,
+        "no_host": false,
+        "repack": true,
+        "fit_target": 0,
+        "fit_min_ctx": 0,
+        "n_prompt": 1024,
+        "n_gen": 0,
+        "n_depth": 0,
+        "test_time": "2026-12-12T11:50:15Z",
+        "avg_ns": 391284100,
+        "stddev_ns": 0,
+        "avg_ts": 2617.024305,
+        "stddev_ts": 0.0,
+        "samples_ns": [
+          391284100
+        ],
+        "samples_ts": [
+          2617.02
+        ]
+      },
+      {
+        "build_commit": "1579b0254",
+        "build_number": 12977,
+        "cpu_info": "AMD Ryzen 7 7800X3D 8-Core Processor           ",
+        "gpu_info": "NVIDIA GeForce RTX 3090",
+        "backends": "CUDA",
+        "model_filename": "C:\\Dev\\Qwen4\\models\\UD-IQ4_XS\\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+        "model_type": "qwen4exp 35B.A3B IQ4_XS - 4.25 bpw",
+        "model_size": 32025533952,
+        "model_n_params": 56376690560,
+        "n_batch": 1024,
+        "n_ubatch": 256,
+        "n_threads": 8,
+        "cpu_mask": "0x0",
+        "cpu_strict": false,
+        "poll": 50,
+        "type_k": "q8_0",
+        "type_v": "q8_0",
+        "n_gpu_layers": 99,
+        "n_cpu_moe": 0,
+        "split_mode": "layer",
+        "main_gpu": 0,
+        "no_kv_offload": false,
+        "flash_attn": 1,
+        "devices": "CUDA0",
+        "tensor_split": "0.00",
+        "tensor_buft_overrides": "per_layer_token_embd=CPU",
+        "load_mode": "mmap",
+        "lazy_mode": "on",
+        "embeddings": false,
+        "no_op_offload": 0,
+        "no_host": false,
+        "repack": true,
+        "fit_target": 0,
+        "fit_min_ctx": 0,
+        "n_prompt": 4096,
+        "n_gen": 0,
+        "n_depth": 0,
+        "test_time": "2026-12-12T11:50:16Z",
+        "avg_ns": 1706087500,
+        "stddev_ns": 0,
+        "avg_ts": 2400.81473,
+        "stddev_ts": 0.0,
+        "samples_ns": [
+          1706087500
+        ],
+        "samples_ts": [
+          2400.81
+        ]
+      },
+      {
+        "build_commit": "1579b0254",
+        "build_number": 12977,
+        "cpu_info": "AMD Ryzen 7 7800X3D 8-Core Processor           ",
+        "gpu_info": "NVIDIA GeForce RTX 3090",
+        "backends": "CUDA",
+        "model_filename": "C:\\Dev\\Qwen4\\models\\UD-IQ4_XS\\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+        "model_type": "qwen4exp 35B.A3B IQ4_XS - 4.25 bpw",
+        "model_size": 32025533952,
+        "model_n_params": 56376690560,
+        "n_batch": 1024,
+        "n_ubatch": 256,
+        "n_threads": 8,
+        "cpu_mask": "0x0",
+        "cpu_strict": false,
+        "poll": 50,
+        "type_k": "q8_0",
+        "type_v": "q8_0",
+        "n_gpu_layers": 99,
+        "n_cpu_moe": 0,
+        "split_mode": "layer",
+        "main_gpu": 0,
+        "no_kv_offload": false,
+        "flash_attn": 1,
+        "devices": "CUDA0",
+        "tensor_split": "0.00",
+        "tensor_buft_overrides": "per_layer_token_embd=CPU",
+        "load_mode": "mmap",
+        "lazy_mode": "on",
+        "embeddings": false,
+        "no_op_offload": 0,
+        "no_host": false,
+        "repack": true,
+        "fit_target": 0,
+        "fit_min_ctx": 0,
+        "n_prompt": 8192,
+        "n_gen": 0,
+        "n_depth": 0,
+        "test_time": "2026-12-12T11:50:19Z",
+        "avg_ns": 3302987100,
+        "stddev_ns": 0,
+        "avg_ts": 2480.179229,
+        "stddev_ts": 0.0,
+        "samples_ns": [
+          3302987100
+        ],
+        "samples_ts": [
+          2480.18
+        ]
+      },
+      {
+        "build_commit": "1579b0254",
+        "build_number": 12977,
+        "cpu_info": "AMD Ryzen 7 7800X3D 8-Core Processor           ",
+        "gpu_info": "NVIDIA GeForce RTX 3090",
+        "backends": "CUDA",
+        "model_filename": "C:\\Dev\\Qwen4\\models\\UD-IQ4_XS\\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+        "model_type": "qwen4exp 35B.A3B IQ4_XS - 4.25 bpw",
+        "model_size": 32025533952,
+        "model_n_params": 56376690560,
+        "n_batch": 1024,
+        "n_ubatch": 256,
+        "n_threads": 8,
+        "cpu_mask": "0x0",
+        "cpu_strict": false,
+        "poll": 50,
+        "type_k": "q8_0",
+        "type_v": "q8_0",
+        "n_gpu_layers": 99,
+        "n_cpu_moe": 0,
+        "split_mode": "layer",
+        "main_gpu": 0,
+        "no_kv_offload": false,
+        "flash_attn": 1,
+        "devices": "CUDA0",
+        "tensor_split": "0.00",
+        "tensor_buft_overrides": "per_layer_token_embd=CPU",
+        "load_mode": "mmap",
+        "lazy_mode": "on",
+        "embeddings": false,
+        "no_op_offload": 0,
+        "no_host": false,
+        "repack": true,
+        "fit_target": 0,
+        "fit_min_ctx": 0,
+        "n_prompt": 16384,
+        "n_gen": 0,
+        "n_depth": 0,
+        "test_time": "2026-12-12T11:50:26Z",
+        "avg_ns": 6633682200,
+        "stddev_ns": 0,
+        "avg_ts": 2469.819854,
+        "stddev_ts": 0.0,
+        "samples_ns": [
+          6633682200
+        ],
+        "samples_ts": [
+          2469.82
+        ]
+      },
+      {
+        "build_commit": "1579b0254",
+        "build_number": 12977,
+        "cpu_info": "AMD Ryzen 7 7800X3D 8-Core Processor           ",
+        "gpu_info": "NVIDIA GeForce RTX 3090",
+        "backends": "CUDA",
+        "model_filename": "C:\\Dev\\Qwen4\\models\\UD-IQ4_XS\\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+        "model_type": "qwen4exp 35B.A3B IQ4_XS - 4.25 bpw",
+        "model_size": 32025533952,
+        "model_n_params": 56376690560,
+        "n_batch": 1024,
+        "n_ubatch": 256,
+        "n_threads": 8,
+        "cpu_mask": "0x0",
+        "cpu_strict": false,
+        "poll": 50,
+        "type_k": "q8_0",
+        "type_v": "q8_0",
+        "n_gpu_layers": 99,
+        "n_cpu_moe": 0,
+        "split_mode": "layer",
+        "main_gpu": 0,
+        "no_kv_offload": false,
+        "flash_attn": 1,
+        "devices": "CUDA0",
+        "tensor_split": "0.00",
+        "tensor_buft_overrides": "per_layer_token_embd=CPU",
+        "load_mode": "mmap",
+        "lazy_mode": "on",
+        "embeddings": false,
+        "no_op_offload": 0,
+        "no_host": false,
+        "repack": true,
+        "fit_target": 0,
+        "fit_min_ctx": 0,
+        "n_prompt": 32768,
+        "n_gen": 0,
+        "n_depth": 0,
+        "test_time": "2026-12-12T11:50:40Z",
+        "avg_ns": 12811611100,
+        "stddev_ns": 0,
+        "avg_ts": 2557.679885,
+        "stddev_ts": 0.0,
+        "samples_ns": [
+          12811611100
+        ],
+        "samples_ts": [
+          2557.68
+        ]
+      },
+      {
+        "build_commit": "1579b0254",
+        "build_number": 12977,
+        "cpu_info": "AMD Ryzen 7 7800X3D 8-Core Processor           ",
+        "gpu_info": "NVIDIA GeForce RTX 3090",
+        "backends": "CUDA",
+        "model_filename": "C:\\Dev\\Qwen4\\models\\UD-IQ4_XS\\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+        "model_type": "qwen4exp 35B.A3B IQ4_XS - 4.25 bpw",
+        "model_size": 32025533952,
+        "model_n_params": 56376690560,
+        "n_batch": 1024,
+        "n_ubatch": 256,
+        "n_threads": 8,
+        "cpu_mask": "0x0",
+        "cpu_strict": false,
+        "poll": 50,
+        "type_k": "q8_0",
+        "type_v": "q8_0",
+        "n_gpu_layers": 99,
+        "n_cpu_moe": 0,
+        "split_mode": "layer",
+        "main_gpu": 0,
+        "no_kv_offload": false,
+        "flash_attn": 1,
+        "devices": "CUDA0",
+        "tensor_split": "0.00",
+        "tensor_buft_overrides": "per_layer_token_embd=CPU",
+        "load_mode": "mmap",
+        "lazy_mode": "on",
+        "embeddings": false,
+        "no_op_offload": 0,
+        "no_host": false,
+        "repack": true,
+        "fit_target": 0,
+        "fit_min_ctx": 0,
+        "n_prompt": 65536,
+        "n_gen": 0,
+        "n_depth": 0,
+        "test_time": "2026-12-12T11:51:06Z",
+        "avg_ns": 24288548200,
+        "stddev_ns": 0,
+        "avg_ts": 2698.226319,
+        "stddev_ts": 0.0,
+        "samples_ns": [
+          24288548200
+        ],
+        "samples_ts": [
+          2698.23
+        ]
+      },
+      {
+        "build_commit": "1579b0254",
+        "build_number": 12977,
+        "cpu_info": "AMD Ryzen 7 7800X3D 8-Core Processor           ",
+        "gpu_info": "NVIDIA GeForce RTX 3090",
+        "backends": "CUDA",
+        "model_filename": "C:\\Dev\\Qwen4\\models\\UD-IQ4_XS\\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+        "model_type": "qwen4exp 35B.A3B IQ4_XS - 4.25 bpw",
+        "model_size": 32025533952,
+        "model_n_params": 56376690560,
+        "n_batch": 1024,
+        "n_ubatch": 256,
+        "n_threads": 8,
+        "cpu_mask": "0x0",
+        "cpu_strict": false,
+        "poll": 50,
+        "type_k": "q8_0",
+        "type_v": "q8_0",
+        "n_gpu_layers": 99,
+        "n_cpu_moe": 0,
+        "split_mode": "layer",
+        "main_gpu": 0,
+        "no_kv_offload": false,
+        "flash_attn": 1,
+        "devices": "CUDA0",
+        "tensor_split": "0.00",
+        "tensor_buft_overrides": "per_layer_token_embd=CPU",
+        "load_mode": "mmap",
+        "lazy_mode": "on",
+        "embeddings": false,
+        "no_op_offload": 0,
+        "no_host": false,
+        "repack": true,
+        "fit_target": 0,
+        "fit_min_ctx": 0,
+        "n_prompt": 0,
+        "n_gen": 128,
+        "n_depth": 0,
+        "test_time": "2026-12-12T11:51:55Z",
+        "avg_ns": 1067327900,
+        "stddev_ns": 0,
+        "avg_ts": 119.925657,
+        "stddev_ts": 0.0,
+        "samples_ns": [
+          1067327900
+        ],
+        "samples_ts": [
+          119.926
+        ]
+      }
+    ],
+    "telemetry": {
+      "cpu_pct": {
+        "min": 0.0,
+        "max": 92.1,
+        "mean": 52.92
+      },
+      "system_ram_used_mib": {
+        "min": 10515.93,
+        "max": 38692.14,
+        "mean": 34049.56
+      },
+      "process_rss_mib": {
+        "min": 1.97,
+        "max": 28177.58,
+        "mean": 23509.41
+      },
+      "dedicated_gpu_mib": {
+        "min": 380.0,
+        "max": 20674.0,
+        "mean": 19547.05
+      },
+      "free_gpu_mib": {
+        "min": 3649.0,
+        "max": 23943.0,
+        "mean": 4775.95
+      },
+      "gpu_util_pct": {
+        "min": 0.0,
+        "max": 99.0,
+        "mean": 83.83
+      },
+      "gpu_temp_c": {
+        "min": 65.0,
+        "max": 83.0,
+        "mean": 78.5
+      },
+      "gpu_power_w": {
+        "min": 125.19,
+        "max": 369.98,
+        "mean": 339.23
+      },
+      "process_shared_gpu_mib": {
+        "min": 74.0,
+        "max": 98.0,
+        "mean": 93.48
+      },
+      "process_dedicated_gpu_mib": {
+        "min": 223.51,
+        "max": 20167.71,
+        "mean": 19174.99
+      }
+    },
+    "command": [
+      "C:\\Dev\\Qwen4\\bin\\b12977-cuda12.4\\llama-bench.exe",
+      "-m",
+      "C:\\Dev\\Qwen4\\models\\UD-IQ4_XS\\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+      "-o",
+      "json",
+      "-r",
+      "1",
+      "-p",
+      "1024,4096,8192,16384,32768,65536",
+      "-n",
+      "128",
+      "-b",
+      "1024",
+      "-ub",
+      "256",
+      "-t",
+      "8",
+      "-ngl",
+      "99",
+      "-dev",
+      "CUDA0",
+      "-fa",
+      "on",
+      "-lm",
+      "mmap",
+      "-lzm",
+      "on",
+      "-ot",
+      "per_layer_token_embd=CPU",
+      "-ctk",
+      "q8_0",
+      "-ctv",
+      "q8_0",
+      "--progress"
+    ]
+  },
+  "final_validation": {
+    "server": {
+      "pid": 13964,
+      "executable": "C:\\Dev\\Qwen4\\bin\\b12977-cuda12.4\\llama-server.exe",
+      "start_ticks": "639326733071826551",
+      "config_path": "C:\\Dev\\Qwen4\\config\\server.json",
+      "config_sha256": "75CFF7F5792CF6BBE596BF8D33CB3B3120C04E665781719A467277062847864D",
+      "url": "http://127.0.0.1:8000",
+      "log_prefix": "C:\\Dev\\Qwen4\\logs\\server-20261212-125507-118",
+      "load_seconds": 7.707
+    },
+    "web_ui_http": 200,
+    "streaming_chat": {
+      "ttft_s": 0.2611845000064932,
+      "elapsed_s": 0.44370580004760996,
+      "client_decode_tps": 120.5338773887981,
+      "token_events": 21,
+      "finish_reason": "stop",
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 29,
+        "prompt_ms": 253.667,
+        "prompt_per_token_ms": 8.747137931034484,
+        "prompt_per_second": 114.3231086424328,
+        "predicted_n": 23,
+        "predicted_ms": 182.461,
+        "predicted_per_token_ms": 8.293681818181819,
+        "predicted_per_second": 120.57371164248798,
+        "draft_n": 12,
+        "draft_n_accepted": 10
+      },
+      "usage": {
+        "completion_tokens": 23,
+        "prompt_tokens": 29,
+        "total_tokens": 52,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "output": "ready",
+      "reasoning": "The user wants me to reply with exactly the word \"ready\". I should just say \"ready\"."
+    },
+    "nonstreaming_chat": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "ready",
+            "reasoning_content": "The user wants me to reply with exactly the word \"ready\". I should just say \"ready\"."
+          }
+        }
+      ],
+      "created": 1797076515,
+      "model": "qwen4-35b-a3b-ud-iq4-xs",
+      "system_fingerprint": "b12977-1579b0254",
+      "object": "chat.completion",
+      "usage": {
+        "completion_tokens": 23,
+        "prompt_tokens": 29,
+        "total_tokens": 52,
+        "prompt_tokens_details": {
+          "cached_tokens": 25
+        }
+      },
+      "id": "chatcmpl-812VxuRqwmnxhfHJNrAig9nveQchVKbW",
+      "timings": {
+        "cache_n": 25,
+        "prompt_n": 4,
+        "prompt_ms": 52.499,
+        "prompt_per_token_ms": 13.12475,
+        "prompt_per_second": 76.19192746528505,
+        "predicted_n": 23,
+        "predicted_ms": 153.943,
+        "predicted_per_token_ms": 6.997409090909091,
+        "predicted_per_second": 142.91003813099653,
+        "draft_n": 12,
+        "draft_n_accepted": 10
+      }
+    }
+  }
+}

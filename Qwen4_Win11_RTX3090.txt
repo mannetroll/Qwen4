@@ -1,0 +1,317 @@
+# Local Qwen4 AI Server — FRACTAL
+
+## 1. Target hardware
+
+- Hostname: FRACTAL
+- Operating system: Windows 11 Pro
+- GPU: NVIDIA GeForce RTX 3090
+- Dedicated GPU memory: 24 GB GDDR6X
+- GPU architecture: NVIDIA Ampere (SM 8.6)
+- Native CUDA acceleration
+- Detect CPU, system RAM and available SSD capacity automatically.
+
+## 2. Objective
+
+Install, configure, launch and benchmark Qwen4-35B-A3B as a local AI inference server optimized for the NVIDIA RTX 3090.
+
+Target model architecture:
+
+- Qwen4-35B-A3B
+- Mixture of Experts (MoE)
+- Approximately 35 billion total parameters
+- Approximately 3 billion active parameters per token
+
+Preferred inference engine:
+
+- llama.cpp with native CUDA acceleration.
+- GGUF model format.
+- Flash Attention where supported.
+- MTP speculative decoding where supported.
+
+Execute the tasks autonomously in the current directory. Do not merely produce installation instructions.
+
+## 3. System verification
+
+Detect and report:
+
+- Windows version.
+- CPU model and core count.
+- Installed system RAM.
+- Available SSD capacity.
+- NVIDIA driver version.
+- Available CUDA version.
+- GPU compute capability.
+- Available and occupied GPU memory.
+- Installed Python, uv, Git, CMake and Visual Studio build tools.
+
+Use `nvidia-smi` to verify GPU status.
+
+Preserve existing development environments, CUDA installations and NVIDIA drivers.
+
+## 4. Model selection
+
+Investigate the latest available official and reputable GGUF distributions of Qwen4-35B-A3B.
+
+Verify that the model architecture is supported by the selected inference engine.
+
+Evaluate available quantizations, including where available:
+
+- Q4_K_M
+- Q4_K_XL
+- Q5_K_M
+- Q5_K_XL
+- Q6_K
+- Q6_K_XL
+- Q8_0
+- Q8_K_XL
+
+For each candidate, determine:
+
+- Total download size.
+- Actual GPU memory requirements.
+- CPU memory requirements.
+- KV-cache requirements.
+- Expected quantization quality.
+- Compatibility with CUDA acceleration.
+- Compatibility with MTP speculative decoding.
+
+Select the highest-quality quantization that provides good generation performance while keeping as much of the model as possible in the 24 GB GPU memory.
+
+Prioritize fully GPU-resident inference over higher quantization precision requiring extensive CPU offloading.
+
+Do not assume that the entire GGUF file must reside in VRAM. Investigate the actual architecture, tensor allocation and any SSD-backed components.
+
+If the specified Qwen4 model is unavailable, report the problem. Do not silently substitute another model.
+
+## 5. Runtime installation
+
+Install the latest compatible stable llama.cpp CUDA release.
+
+Official repository:
+
+https://github.com/ggml-org/llama.cpp
+
+Prefer official precompiled Windows CUDA binaries when suitable.
+
+If compilation is necessary:
+
+- Use CMake.
+- Use Visual Studio C++ build tools.
+- Enable GGML CUDA support.
+- Optimize for NVIDIA compute capability 8.6.
+- Build in Release mode.
+
+Use uv for Python dependencies and benchmark tooling.
+
+Avoid:
+
+- Docker.
+- WSL2 unless native Windows execution is demonstrably unsuitable.
+- CPU-only inference.
+- Unnecessary CUDA toolkit installations.
+- Unnecessary NVIDIA driver modifications.
+
+## 6. Model download
+
+Download the selected GGUF model from a verified repository.
+
+Use resumable downloads.
+
+Avoid downloading all quantization variants unnecessarily.
+
+Organize the project as:
+
+```text
+C:/Dev/Qwen4/
+    bin/
+    models/
+    config/
+    scripts/
+    benchmarks/
+    logs/
+```
+
+Validate downloaded files using available checksums or repository metadata.
+
+## 7. GPU optimization
+
+Optimize inference for the RTX 3090.
+
+Investigate and configure:
+
+- Maximum practical GPU layer offloading.
+- MoE expert placement.
+- Flash Attention.
+- Quantized KV cache.
+- CUDA graph execution.
+- MTP speculative decoding.
+- Context length.
+- Prompt batch size.
+- Micro-batch size.
+- CPU thread count.
+- Memory mapping.
+- GPU memory headroom.
+
+Target an initial context length of 32,768 tokens if sufficient memory is available.
+
+Avoid spilling GPU allocations into Windows shared GPU memory.
+
+Maintain sufficient VRAM headroom for Windows and the display system.
+
+Verify all command-line parameters against the actual installed llama.cpp version.
+
+Do not invent configuration parameters.
+
+## 8. Start the inference server
+
+Launch llama-server with an OpenAI-compatible REST API.
+
+Local endpoint:
+
+```text
+http://127.0.0.1:8000/v1
+```
+
+Web interface:
+
+```text
+http://127.0.0.1:8000
+```
+
+Requirements:
+
+- Bind to localhost by default.
+- Enable the built-in web interface if available.
+- Enable streaming responses.
+- Configure a descriptive model alias.
+- Capture server output in log files.
+- Open the web interface in the default browser.
+
+Provide an optional configuration for secure LAN access from other computers.
+
+Do not expose the server to the Internet or modify Windows Firewall automatically.
+
+## 9. Benchmarking
+
+Run actual inference benchmarks using llama-bench and the inference API.
+
+Test context lengths:
+
+- 1K
+- 4K
+- 8K
+- 16K
+- 32K
+- 64K, if practical
+
+Measure:
+
+- Model loading time.
+- Time to first token.
+- Prompt processing speed in tokens/s.
+- Generation speed in tokens/s.
+- Dedicated GPU memory usage.
+- Shared GPU memory usage.
+- GPU utilization.
+- GPU temperature.
+- GPU power consumption.
+- CPU utilization.
+- System RAM usage.
+
+Use `nvidia-smi` for GPU telemetry.
+
+Run representative tests for:
+
+- General reasoning.
+- Python code generation.
+- Mathematical reasoning.
+- Long-context processing.
+
+Compare where supported:
+
+- MTP enabled versus disabled.
+- Flash Attention enabled versus disabled.
+- Different KV-cache quantizations.
+- Fully GPU-resident inference versus hybrid CPU/GPU inference.
+
+Benchmark multiple model quantizations only when the expected benefit justifies the additional download.
+
+Do not fabricate benchmark results.
+
+## 10. Comparison with Apple M1 Max
+
+Prepare benchmark output suitable for comparison with another system:
+
+- Apple MacBook Pro M1 Max.
+- 64 GB unified memory.
+- MLX/oMLX inference runtime.
+- Qwen4-35B-A3B-oQ8e-mtp.
+
+Use identical test prompts and comparable context lengths where possible.
+
+Distinguish between standard autoregressive decoding and speculative decoding.
+
+Do not directly compare results obtained using substantially different workloads without documenting the differences.
+
+## 11. Project deliverables
+
+Create:
+
+```text
+README.md
+setup.ps1
+start.ps1
+stop.ps1
+status.ps1
+benchmark.ps1
+benchmark.py
+benchmark_results.json
+benchmark_results.md
+config/server.json
+requirements.txt
+```
+
+The PowerShell scripts must support:
+
+- Reproducible installation.
+- Idempotent setup.
+- Server startup.
+- Server shutdown.
+- Process status.
+- GPU monitoring.
+- Benchmark execution.
+- Configuration changes.
+
+Server startup must be possible with:
+
+```powershell
+.\start.ps1
+```
+
+Server shutdown must be possible with:
+
+```powershell
+.\stop.ps1
+```
+
+## 12. Completion criteria
+
+The task is complete when:
+
+- The model is downloaded and verified.
+- Native CUDA acceleration is active.
+- GPU memory allocation is optimized.
+- The inference server is running.
+- The web interface is accessible.
+- A successful OpenAI-compatible API response is verified.
+- Actual benchmark results are available.
+- Startup and shutdown scripts work.
+- Installation and configuration are documented.
+
+Resolve installation problems autonomously.
+
+Use current official documentation.
+
+Leave the inference server running after successful validation.
+
+Start executing now.

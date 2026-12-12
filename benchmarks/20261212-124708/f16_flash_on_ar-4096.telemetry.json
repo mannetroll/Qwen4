@@ -1,0 +1,93 @@
+[
+  {
+    "utc": "2026-12-12T11:49:16.976333+00:00",
+    "cpu_pct": 0.0,
+    "system_ram_used_mib": 29431.71484375,
+    "process_rss_mib": 19253.90234375,
+    "dedicated_gpu_mib": 20280.0,
+    "free_gpu_mib": 4043.0,
+    "gpu_util_pct": 0.0,
+    "gpu_temp_c": 60.0,
+    "gpu_power_w": 76.19,
+    "process_shared_gpu_mib": 94.0,
+    "process_dedicated_gpu_mib": 19885.70703125
+  },
+  {
+    "utc": "2026-12-12T11:49:17.383220+00:00",
+    "cpu_pct": 55.6,
+    "system_ram_used_mib": 29835.10546875,
+    "process_rss_mib": 19662.421875,
+    "dedicated_gpu_mib": 20312.0,
+    "free_gpu_mib": 4011.0,
+    "gpu_util_pct": 98.0,
+    "gpu_temp_c": 61.0,
+    "gpu_power_w": 90.31,
+    "process_shared_gpu_mib": 94.0,
+    "process_dedicated_gpu_mib": 19917.70703125
+  },
+  {
+    "utc": "2026-12-12T11:49:17.792846+00:00",
+    "cpu_pct": 61.3,
+    "system_ram_used_mib": 29841.31640625,
+    "process_rss_mib": 19670.5078125,
+    "dedicated_gpu_mib": 20312.0,
+    "free_gpu_mib": 4011.0,
+    "gpu_util_pct": 98.0,
+    "gpu_temp_c": 61.0,
+    "gpu_power_w": 90.31,
+    "process_shared_gpu_mib": 94.0,
+    "process_dedicated_gpu_mib": 19917.70703125
+  },
+  {
+    "utc": "2026-12-12T11:49:18.202123+00:00",
+    "cpu_pct": 63.6,
+    "system_ram_used_mib": 29851.40234375,
+    "process_rss_mib": 19678.83203125,
+    "dedicated_gpu_mib": 20312.0,
+    "free_gpu_mib": 4011.0,
+    "gpu_util_pct": 94.0,
+    "gpu_temp_c": 68.0,
+    "gpu_power_w": 202.1,
+    "process_shared_gpu_mib": 94.0,
+    "process_dedicated_gpu_mib": 19917.70703125
+  },
+  {
+    "utc": "2026-12-12T11:49:18.611344+00:00",
+    "cpu_pct": 64.7,
+    "system_ram_used_mib": 30001.43359375,
+    "process_rss_mib": 19826.375,
+    "dedicated_gpu_mib": 20312.0,
+    "free_gpu_mib": 4011.0,
+    "gpu_util_pct": 94.0,
+    "gpu_temp_c": 70.0,
+    "gpu_power_w": 330.39,
+    "process_shared_gpu_mib": 94.0,
+    "process_dedicated_gpu_mib": 19917.70703125
+  },
+  {
+    "utc": "2026-12-12T11:49:19.020447+00:00",
+    "cpu_pct": 31.0,
+    "system_ram_used_mib": 30023.58984375,
+    "process_rss_mib": 19846.28125,
+    "dedicated_gpu_mib": 20312.0,
+    "free_gpu_mib": 4011.0,
+    "gpu_util_pct": 92.0,
+    "gpu_temp_c": 68.0,
+    "gpu_power_w": 346.97,
+    "process_shared_gpu_mib": 94.0,
+    "process_dedicated_gpu_mib": 19917.70703125
+  },
+  {
+    "utc": "2026-12-12T11:49:19.415327+00:00",
+    "cpu_pct": 18.1,
+    "system_ram_used_mib": 30041.0546875,
+    "process_rss_mib": 19848.265625,
+    "dedicated_gpu_mib": 20312.0,
+    "free_gpu_mib": 4011.0,
+    "gpu_util_pct": 94.0,
+    "gpu_temp_c": 69.0,
+    "gpu_power_w": 328.79,
+    "process_shared_gpu_mib": 94.0,
+    "process_dedicated_gpu_mib": 19917.70703125
+  }
+]

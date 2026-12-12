@@ -1,0 +1,17 @@
+{
+  "host": "127.0.0.1",
+  "port": 8000,
+  "alias": "qwen4-35b-a3b-ud-iq4-xs",
+  "context": 32768,
+  "batch": 1024,
+  "ubatch": 256,
+  "threads": 8,
+  "gpu_layers": 99,
+  "cpu_expert_layers": 0,
+  "flash_attention": "off",
+  "cache_k": "f16",
+  "cache_v": "f16",
+  "mtp_depth": 0,
+  "api_key_file": null,
+  "min_free_vram_mib": 1024
+}
