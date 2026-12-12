@@ -1,6 +1,9 @@
 {
-  "max_context_window": 32768,
-  "max_tokens": 4096,
+  "max_context_window": 65536,
+  "max_tokens": 16384,
+  "enable_thinking": true,
+  "thinking_budget_enabled": true,
+  "thinking_budget_tokens": 4096,
   "is_default": true,
   "is_pinned": true,
   "trust_remote_code": true,

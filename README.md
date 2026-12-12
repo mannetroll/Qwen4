@@ -23,7 +23,7 @@ curl -fsS http://127.0.0.1:8000/v1/chat/completions \
   }'
 ```
 
-The serving profile uses oMLX 0.8.5, a 32,768-token window, one concurrent request, FP16 activations, and Lightning MTP with runtime-selected depth. The 48 GiB memory guard leaves room for macOS. SSD N-gram Offload maps the model's 23 GB embedding table and reads only needed rows. oMLX keeps up to 512 MB of hot prefix cache and 8 GB of SSD cache. The pinned model's tokenizer requires per-model trust for its bundled Python code. Setup verifies the tokenizer files before launch. [oMLX release](https://github.com/jundot/omlx/releases/tag/v0.8.5) · [Pinned model](https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ8e-mtp/tree/a6ecad024f2202ba0f0969d5f98d2e4498494619)
+The serving profile uses oMLX 0.8.5, a 65,536-token window, a default response budget of 16,384 tokens including up to 4,096 thinking tokens, one concurrent request, FP16 activations, and Lightning MTP with runtime-selected depth. The 48 GiB memory guard leaves room for macOS. SSD N-gram Offload maps the model's 23 GB embedding table and reads only needed rows. oMLX keeps up to 512 MB of hot prefix cache and 8 GB of SSD cache. The pinned model's tokenizer requires per-model trust for its bundled Python code. Setup verifies the tokenizer files before launch. [oMLX release](https://github.com/jundot/omlx/releases/tag/v0.8.5) · [Pinned model](https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ8e-mtp/tree/a6ecad024f2202ba0f0969d5f98d2e4498494619)
 
 Edit `config/omlx-server.json` or `config/omlx-model.json` while the server is stopped. Runtime logs are in `logs/omlx-server.log`. Use `./start.sh --mtp off` to start with standard decoding.
 
