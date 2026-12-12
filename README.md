@@ -1,4 +1,43 @@
-# Qwen4-35B-A3B on FRACTAL
+# Local Qwen4-35B-A3B
+
+## macOS on Apple Silicon
+
+Run from the checkout with `uv` installed. The first launch installs oMLX in `.venv-omlx` with native Python 3.13, downloads the pinned 57.8 GiB MLX model, and verifies all 13 safetensors shards. Later launches reuse the verified installation. Run `./setup.sh --verify` to recheck the model hashes. Interrupted downloads resume into the same model directory.
+
+```bash
+./start.sh
+./status.sh
+./stop.sh
+```
+
+The chat opens at [http://127.0.0.1:8000/admin/chat](http://127.0.0.1:8000/admin/chat). oMLX supplies the browser's local key automatically. OpenAI-compatible clients use `http://127.0.0.1:8000/v1` and model ID `Qwen4-35B-A3B-oQ8e-mtp` without a key. Pass `--no-browser` to suppress opening the chat.
+
+```bash
+curl -fsS http://127.0.0.1:8000/v1/chat/completions \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "model": "Qwen4-35B-A3B-oQ8e-mtp",
+    "messages": [{"role": "user", "content": "Reply with a short greeting."}],
+    "max_tokens": 64,
+    "chat_template_kwargs": {"enable_thinking": false}
+  }'
+```
+
+The serving profile uses oMLX 0.8.5, a 32,768-token window, one concurrent request, FP16 activations, and Lightning MTP with runtime-selected depth. The 48 GiB memory guard leaves room for macOS. SSD N-gram Offload maps the model's 23 GB embedding table and reads only needed rows. oMLX keeps up to 512 MB of hot prefix cache and 8 GB of SSD cache. The pinned model's tokenizer requires per-model trust for its bundled Python code. Setup verifies the tokenizer files before launch. [oMLX release](https://github.com/jundot/omlx/releases/tag/v0.8.5) · [Pinned model](https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ8e-mtp/tree/a6ecad024f2202ba0f0969d5f98d2e4498494619)
+
+Edit `config/omlx-server.json` or `config/omlx-model.json` while the server is stopped. Runtime logs are in `logs/omlx-server.log`. Use `./start.sh --mtp off` to start with standard decoding.
+
+Run `./codex-qwen4.sh` to open an interactive Codex CLI session using this model. To work in another repository, run the launcher by absolute path from that repository. It starts oMLX if needed, reads the active context window, and forwards extra arguments to Codex. The local session uses a compact model prompt and disables app connectors and Codex web search to leave room for project context.
+
+The validation host was a MacBook Pro M1 Max with 10 CPU cores, 32 GPU cores, 64 GiB of unified memory, and macOS 27.2.1 (26B131). It had 155 GiB of free disk space before setup. The project used uv 0.12.13, CPython 3.13.11, MLX 0.32.5 and mlx-lm 0.32.3.dev8+g0d4d3d04f. The system had Homebrew 7.0.21 and Python 3.15.2 on PATH.
+
+```bash
+.venv-omlx/bin/python benchmark.py
+```
+
+The benchmark restarts oMLX for the MTP on/off comparison, runs 1K through 32K with prefix reuse disabled, and restores the default serving profile. The 32K workload reserves 128 tokens for the answer. Use `--quick` for 1K and 4K. Full responses, timings and telemetry are summarized in `benchmark_results.json` and `benchmark_results.md`.
+
+## Windows on FRACTAL
 
 The Windows launcher serves the Unsloth text GGUF through llama.cpp. Open the built-in chat at http://127.0.0.1:8000. OpenAI-compatible clients use `http://127.0.0.1:8000/v1` and model ID `qwen4-35b-a3b-ud-iq4-xs`. The chat completions endpoint supports streaming.
 
@@ -97,9 +136,9 @@ Run `ssh -N fractal-qwen` on the client and open its local port 8000. For a seco
 
 The benchmark temporarily restarts the server through its profile matrix and restores the default server when done. Sustained context sweeps reserve 128 tokens for generation. The 32K and 64K sweep rows use 32,640 and 65,408 input tokens, respectively. A separate set of OpenAI chat requests uses the preserved fixtures and a 96-token cap. The three short chat questions use a 3,072-token cap. The matched Windows results are in the report alongside the synthetic runs. Native llama-bench runs use synthetic token IDs. Raw JSON, prompts, and timestamped telemetry are in `benchmarks/`. The summaries are `benchmark_results.md` and `benchmark_results.json`.
 
-### Reproducing the chat workload on Apple M1 Max
+### Replaying Windows chat workloads on another server
 
-Copy `benchmark.py`, `requirements.txt`, and the timestamped fixture folder containing `prompt-*.txt`. In oMLX, select the Qwen4-35B-A3B-oQ8e-mtp model and use the exact model ID exposed by `/v1/models`. Run with MTP on and then off, clearing prompt caches between modes. Set `OPENAI_API_KEY` in the shell if needed.
+Copy the `prompt-*.txt` fixtures that fit the target server's context window into a fixture directory. Use the model ID exposed by `/v1/models` and set `OPENAI_API_KEY` when the endpoint requires it.
 
 ```bash
 uv run --with-requirements requirements.txt benchmark.py \

@@ -6,9 +6,10 @@ import os
 from pathlib import Path
 import statistics
 import subprocess
+import sys
 import threading
 import time
-from urllib.request import Request, urlopen
+from urllib.request import ProxyHandler, Request, build_opener, urlopen
 
 import psutil
 
@@ -134,15 +135,16 @@ class Telemetry:
 
 
 class API:
-    def __init__(self, url, key=None):
+    def __init__(self, url, key=None, *, direct=False):
         self.url = url.rstrip("/").removesuffix("/v1")
+        self.open = build_opener(ProxyHandler({})).open if direct else urlopen
         self.headers = {"Content-Type": "application/json"}
         if key:
             self.headers["Authorization"] = "Bearer " + key
 
     def request(self, route, payload=None):
         body = json.dumps(payload).encode() if payload is not None else None
-        return urlopen(Request(self.url + route, data=body, headers=self.headers), timeout=600)
+        return self.open(Request(self.url + route, data=body, headers=self.headers), timeout=600)
 
     def json(self, route, payload=None):
         with self.request(route, payload) as response:
@@ -291,6 +293,11 @@ def local_benchmark(folder, quick):
         "runtime": install["runtime"], "model": install["model_files"][0]["file"],
         "profiles": {}, "run_dir": str(folder.relative_to(ROOT)),
     }
+    previous_report = ROOT / "benchmark_results.json"
+    if previous_report.exists():
+        macos = json.loads(read_json(previous_report)).get("macos")
+        if macos:
+            data["macos"] = macos
     powershell("stop.ps1")
     try:
         for name, (settings, contexts) in profiles(default, quick).items():
@@ -416,16 +423,17 @@ def write_report(data):
             lines.append(f"| {name} | {row['usage'].get('prompt_tokens', '—')} | "
                          f"{row['usage'].get('completion_tokens', '—')} | {fmt(row['ttft_s'])} | "
                          f"{fmt(row.get('client_decode_tps'))} |")
-    lines += ["", "## Apple M1 Max comparison", "",
-              "Use the portable chat mode with the same fixture directory on the 64 GB M1 Max and record the oMLX version, "
-              "quantization, and decoding mode. Compare the OpenAI streaming tests using actual token counts and the same output limits. "
-              "The native synthetic sweep and independent published oMLX results use different workloads.", ""]
-    (ROOT / "benchmark_results.md").write_text("\n".join(lines), encoding="utf-8")
+    report = "\n".join(lines) + "\n"
+    if "macos" in data:
+        from scripts.omlx_benchmark import write_report as write_macos_report
+        report += "\n" + write_macos_report(data["macos"])
+    (ROOT / "benchmark_results.md").write_text(report, encoding="utf-8")
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--quick", action="store_true")
+    parser.add_argument("--macos", action="store_true", help="Run the local oMLX benchmark.")
     parser.add_argument("--portable-url", help="Run the same OpenAI chat workloads on another server.")
     parser.add_argument("--model")
     parser.add_argument("--fixtures", type=Path)
@@ -443,6 +451,11 @@ def main():
             result["chat"][file.stem] = chat(api, args.model, file.read_text(encoding="utf-8"), 96)
             save(args.output, result)
         save(args.output, result)
+    elif args.macos or sys.platform == "darwin":
+        from scripts.omlx_benchmark import run_benchmark
+        folder = ROOT / "benchmarks" / dt.datetime.now().strftime("%Y%m%d-%H%M%S-omlx")
+        folder.mkdir(parents=True)
+        run_benchmark(folder, args.quick, API, PROMPTS, save)
     else:
         folder = ROOT / "benchmarks" / dt.datetime.now().strftime("%Y%m%d-%H%M%S")
         folder.mkdir(parents=True)

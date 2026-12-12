@@ -1,0 +1,10 @@
+{
+  "max_context_window": 32768,
+  "max_tokens": 4096,
+  "is_default": true,
+  "is_pinned": true,
+  "trust_remote_code": true,
+  "qwen4_ple_ssd_offload": true,
+  "activation_fp16_enabled": true,
+  "mtp_enabled": true
+}

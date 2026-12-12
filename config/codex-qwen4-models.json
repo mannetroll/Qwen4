@@ -1,0 +1,21 @@
+{
+  "models": [
+    {
+      "slug": "Qwen4-35B-A3B-oQ8e-mtp",
+      "display_name": "Qwen4-35B-A3B-oQ8e-mtp",
+      "description": "Local Apple Silicon model served by oMLX.",
+      "visibility": "list",
+      "supported_in_api": true,
+      "priority": 0,
+      "base_instructions": "You are a coding agent working in the user's project. Follow the user's instructions and applicable AGENTS.md files. Inspect relevant files before editing. Use the available tools to make and verify focused changes. Preserve unrelated work. Report the result and any verification limits concisely.",
+      "shell_type": "shell_command",
+      "supported_reasoning_levels": [],
+      "support_verbosity": false,
+      "apply_patch_tool_type": null,
+      "truncation_policy": {"mode": "tokens", "limit": 4096},
+      "experimental_supported_tools": [],
+      "include_apps_usage_instructions": false,
+      "input_modalities": ["text", "image"]
+    }
+  ]
+}

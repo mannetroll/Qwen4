@@ -1,0 +1,164 @@
+# Local Qwen4 AI Server on Apple Silicon
+
+## Hardware
+
+- Apple MacBook Pro M1 Max
+- 64 GB unified memory
+- macOS ARM64
+- Metal GPU acceleration
+
+## Objective
+
+Install and run Qwen4-35B-A3B locally using the Apple Silicon-optimized MLX framework and oMLX inference server.
+
+Target model:
+https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ8e-mtp
+
+Runtime:
+https://omlx.ai/
+
+## Instructions
+
+Execute the following tasks autonomously in the current directory. Do not merely generate installation instructions. Perform the installation, configuration, startup and validation.
+
+### 1. System verification
+
+- Detect macOS version, processor, GPU cores and available unified memory.
+- Check available disk space.
+- Check installed Python, Homebrew, uv, MLX and oMLX versions.
+- Verify that the specified model repository exists and is compatible with oMLX.
+- If necessary, identify the correct current model repository and runtime version.
+
+### 2. Installation
+
+- Use uv for Python environment and dependency management where supported.
+- Create an isolated project environment.
+- Install the latest compatible stable oMLX runtime.
+- Enable native Apple Silicon Metal acceleration.
+- Avoid Rosetta, Docker and CPU-only inference.
+- Preserve existing Python and Ollama installations.
+
+### 3. Model download
+
+Download Qwen4-35B-A3B using:
+
+- oQ8e quantization.
+- MTP speculative decoding, if supported.
+- MLX-native model format.
+
+Verify available memory and disk capacity before downloading.
+
+Use resumable downloads and avoid duplicate model files.
+
+### 4. Inference configuration
+
+Configure the runtime for:
+
+- Maximum practical GPU acceleration.
+- Initial context length of 32,768 tokens.
+- MTP speculative decoding where supported.
+- Efficient KV-cache management.
+- Batch size optimized for single-user inference.
+- Sufficient memory headroom for macOS.
+- No excessive memory swapping.
+
+Verify all configuration parameters against the actual installed runtime. Do not invent command-line flags.
+
+### 5. Start the server
+
+Launch a local OpenAI-compatible inference API.
+
+Preferred endpoint:
+
+http://127.0.0.1:8000/v1
+
+Bind only to localhost.
+
+If oMLX provides a web-based chat interface, enable it and open it in the default browser.
+
+### 6. Validation and benchmarking
+
+Run actual inference tests and report:
+
+- Model loading time.
+- Time to first token.
+- Prompt processing speed.
+- Generation speed in tokens per second.
+- Peak unified memory usage.
+- GPU utilization, where measurable.
+- Swap usage.
+
+Test context lengths of 1K, 4K, 8K, 16K and 32K.
+
+Include tests for:
+
+- General reasoning.
+- Python code generation.
+- Mathematical reasoning.
+- Long-context processing.
+
+Compare performance with and without MTP speculative decoding if supported.
+
+### 7. Project deliverables
+
+Create the following files:
+
+- `README.md`
+- `setup.sh`
+- `start.sh`
+- `stop.sh`
+- `status.sh`
+- `benchmark.py`
+- `benchmark_results.json`
+- `benchmark_results.md`
+- `config/`
+
+Make the shell scripts executable.
+
+The installation must be reproducible and startup must be possible with a single command:
+
+```bash
+./start.sh
+```
+
+### 8. Completion criteria
+
+The task is complete when:
+
+- The model is downloaded.
+- Metal acceleration is active.
+- The inference server is running.
+- A successful API response has been verified.
+- Initial benchmark results are available.
+- Startup and shutdown scripts work.
+
+Use official documentation and verify all dependencies, model identifiers and configuration options.
+
+Resolve installation problems autonomously. Do not silently downgrade quantization or substitute a different model.
+
+Leave the inference server running after successful validation.
+
+Start executing now.
+
+#
+# Win11 Results
+#
+Qwen4-35B-A3B is running on FRACTAL. I verified both GGUF shards by SHA-256, confirmed that llama.cpp offloaded all 42 layers to the RTX 3090, and tested both streaming and nonstreaming OpenAI-compatible requests.
+
+- Web UI http://127.0.0.1:8000
+- API base URL http://127.0.0.1:8000/v1
+- Model ID qwen4-35b-a3b-ud-iq4-xs
+
+I left the server on the 32K profile with Q8_0 KV cache, Flash Attention, and MTP depth 1. The 64K test ran under a separate profile.
+
+| Context | Time to first token | Prompt tok/s | Decode tok/s | Minimum free VRAM |
+|---|---:|---:|---:|---:|
+| 4K | 1.48 s | 2,788 | 140.2 | 3.47 GiB |
+| 32K | 12.55 s | 2,605 | 124.1 | 3.48 GiB |
+| 64K | 26.32 s | 2,488 | 106.8 | 2.86 GiB |
+
+At 4K, MTP depth 1 increased decode throughput from 114.8 to 140.2 tok/s in the measured runs. The full report includes the llama-bench sweep, telemetry, and Windows chat results with prompts ready to replay on the M1 Max. Apple measurements remain pending.
+
+
+
+

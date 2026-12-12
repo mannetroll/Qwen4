@@ -1,0 +1,7 @@
+{
+  "port": 8000,
+  "memory_guard_gib": 48,
+  "max_concurrent_requests": 1,
+  "ssd_cache_size": "8GB",
+  "hot_cache_size": "512MB"
+}

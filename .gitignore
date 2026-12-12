@@ -22,3 +22,8 @@ __pycache__/
 # Generated runs, with the recorded FRACTAL baseline retained for replay
 /benchmarks/*
 !/benchmarks/20261212-124708/
+
+# Project-local oMLX runtime, environment, downloads and caches
+/.omlx/
+/.venv-omlx/
+/.hf-cache/

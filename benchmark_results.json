@@ -2102,5 +2102,1097 @@
         "draft_n_accepted": 10
       }
     }
+  },
+  "macos": {
+    "started_utc": "2026-12-12T13:40:27.880474+00:00",
+    "macos": "27.2.1",
+    "runtime": "0.8.5",
+    "mlx": "0.32.5",
+    "model": "Qwen4-35B-A3B-oQ8e-mtp",
+    "revision": "a6ecad024f2202ba0f0969d5f98d2e4498494619",
+    "run_dir": "benchmarks/20261212-144027-omlx",
+    "model_settings": {
+      "max_context_window": 32768,
+      "max_tokens": 4096,
+      "is_default": true,
+      "is_pinned": true,
+      "trust_remote_code": true,
+      "qwen4_ple_ssd_offload": true,
+      "activation_fp16_enabled": true,
+      "mtp_enabled": true
+    },
+    "server_settings": {
+      "port": 8000,
+      "memory_guard_gib": 48,
+      "max_concurrent_requests": 1,
+      "ssd_cache_size": "8GB",
+      "hot_cache_size": "512MB"
+    },
+    "profiles": {
+      "on": {
+        "rows": [
+          {
+            "ttft_s": 2.337752667022869,
+            "elapsed_s": 7.510521333024371,
+            "client_decode_tps": 24.551648875140923,
+            "token_events": 18,
+            "finish_reason": "length",
+            "timings": {},
+            "usage": {
+              "prompt_tokens": 1024,
+              "completion_tokens": 128,
+              "total_tokens": 1152,
+              "input_tokens": 1024,
+              "output_tokens": 128,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "time_to_first_token": 2.32,
+              "time_to_first_visible_token": 2.32,
+              "total_time": 7.5,
+              "prompt_eval_duration": 2.32,
+              "generation_duration": 5.17,
+              "prompt_tokens_per_second": 440.73,
+              "generation_tokens_per_second": 24.74
+            },
+            "output": "The reference code for the Aurora relay is **MAPLE-4726**.\n\nThe field journal documents readings taken at thirty consecutive stations, numbered 00000 through 00029, as part of the Aurora relay survey. Wind speed increases by exactly 1 km/h at each successive station, starting from 0 km/h at Station 00000 and reaching 29 km/h by the final entry. Shipments follow a steady linear pattern as well, rising by 17 units per station from 0000 at the first station to 0476 at Station",
+            "reasoning": "",
+            "telemetry": {
+              "gpu_util_pct": {
+                "min": 0,
+                "max": 100,
+                "mean": 65.71428571428571
+              },
+              "server_footprint_gib": {
+                "min": 37.20982353389263,
+                "max": 38.27136227488518,
+                "mean": 37.58731360467417
+              },
+              "server_lifetime_peak_gib": {
+                "min": 37.69115848094225,
+                "max": 38.27136227488518,
+                "mean": 38.136268904698746
+              },
+              "swap_used_mib": {
+                "min": 1647.0,
+                "max": 1647.0,
+                "mean": 1647.0
+              },
+              "system_used_gib": {
+                "min": 53.72898864746094,
+                "max": 54.47801208496094,
+                "mean": 54.26497432163784
+              }
+            },
+            "mtp_acceptance": {
+              "accepted": 80,
+              "drafted": 103
+            },
+            "context": 1024,
+            "expected_prompt_tokens": 1024,
+            "needle_found": true
+          },
+          {
+            "ttft_s": 6.126956833002623,
+            "elapsed_s": 9.593931165989488,
+            "client_decode_tps": 36.63136435468994,
+            "token_events": 18,
+            "finish_reason": "length",
+            "timings": {},
+            "usage": {
+              "prompt_tokens": 4096,
+              "completion_tokens": 128,
+              "total_tokens": 4224,
+              "input_tokens": 4096,
+              "output_tokens": 128,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "time_to_first_token": 6.12,
+              "time_to_first_visible_token": 6.12,
+              "total_time": 9.59,
+              "prompt_eval_duration": 6.12,
+              "generation_duration": 3.47,
+              "prompt_tokens_per_second": 669.09,
+              "generation_tokens_per_second": 36.91
+            },
+            "output": "The reference code for the Aurora relay is **MAPLE-4726**.\n\nThe field journal documents readings from 123 relay stations (00000 through 00122), each recording wind speed, shipment count, and crew-logged battery, tide, and antenna data. Wind speed follows a repeating cycle, incrementing by 1 km/h per station from 0 up to 82 km/h, then resetting back to 0 and climbing again. Shipments increase by a constant 17 units per station, starting at 0 and reaching 2,074 by the",
+            "reasoning": "",
+            "telemetry": {
+              "gpu_util_pct": {
+                "min": 7,
+                "max": 100,
+                "mean": 81.5
+              },
+              "server_footprint_gib": {
+                "min": 37.41580208390951,
+                "max": 38.86305245012045,
+                "mean": 38.15746994233794
+              },
+              "server_lifetime_peak_gib": {
+                "min": 38.27136227488518,
+                "max": 39.02172859758139,
+                "mean": 38.799074878295265
+              },
+              "swap_used_mib": {
+                "min": 1647.0,
+                "max": 1647.0,
+                "mean": 1647.0
+              },
+              "system_used_gib": {
+                "min": 53.226409912109375,
+                "max": 55.34437561035156,
+                "mean": 54.15455457899306
+              }
+            },
+            "mtp_acceptance": {
+              "accepted": 82,
+              "drafted": 97
+            },
+            "context": 4096,
+            "expected_prompt_tokens": 4096,
+            "needle_found": true
+          },
+          {
+            "ttft_s": 10.160402166016866,
+            "elapsed_s": 12.954451208002865,
+            "client_decode_tps": 45.45374762274354,
+            "token_events": 18,
+            "finish_reason": "length",
+            "timings": {},
+            "usage": {
+              "prompt_tokens": 8192,
+              "completion_tokens": 128,
+              "total_tokens": 8320,
+              "input_tokens": 8192,
+              "output_tokens": 128,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "time_to_first_token": 10.15,
+              "time_to_first_visible_token": 10.15,
+              "total_time": 12.95,
+              "prompt_eval_duration": 10.15,
+              "generation_duration": 2.8,
+              "prompt_tokens_per_second": 806.76,
+              "generation_tokens_per_second": 45.8
+            },
+            "output": "The reference code for the Aurora relay is **MAPLE-4726**.\n\nThe field journal documents readings from 247 relay stations (Station 00000 through Station 00246), each recording wind speed, shipment volume, and crew-logged battery, tide, and antenna data. Wind speed follows a repeating cycle, incrementing from 0 to 82 km/h before resetting to 0, with the cycle repeating three full times across the station sequence. Shipment volume increases linearly by 17 units per station, starting at 0000 and reaching 4",
+            "reasoning": "",
+            "telemetry": {
+              "gpu_util_pct": {
+                "min": 62,
+                "max": 100,
+                "mean": 96.20833333333333
+              },
+              "server_footprint_gib": {
+                "min": 37.58248909562826,
+                "max": 39.306015096604824,
+                "mean": 38.75578443457683
+              },
+              "server_lifetime_peak_gib": {
+                "min": 39.02172859758139,
+                "max": 39.306320272386074,
+                "mean": 39.19528270016114
+              },
+              "swap_used_mib": {
+                "min": 1647.0,
+                "max": 1647.0,
+                "mean": 1647.0
+              },
+              "system_used_gib": {
+                "min": 53.30250549316406,
+                "max": 55.10905456542969,
+                "mean": 54.427680333455406
+              }
+            },
+            "mtp_acceptance": {
+              "accepted": 74,
+              "drafted": 87
+            },
+            "context": 8192,
+            "expected_prompt_tokens": 8192,
+            "needle_found": true
+          },
+          {
+            "ttft_s": 20.984602792013902,
+            "elapsed_s": 23.69643408403499,
+            "client_decode_tps": 46.83182186652502,
+            "token_events": 17,
+            "finish_reason": "length",
+            "timings": {},
+            "usage": {
+              "prompt_tokens": 16384,
+              "completion_tokens": 128,
+              "total_tokens": 16512,
+              "input_tokens": 16384,
+              "output_tokens": 128,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "time_to_first_token": 20.98,
+              "time_to_first_visible_token": 20.98,
+              "total_time": 23.69,
+              "prompt_eval_duration": 20.98,
+              "generation_duration": 2.71,
+              "prompt_tokens_per_second": 781.06,
+              "generation_tokens_per_second": 47.18
+            },
+            "output": "The reference code for the Aurora relay is **MAPLE-4726**.\n\nThe field journal documents readings from 497 relay stations (00000 through 00496), each logging wind speed, shipment count, and crew observations of battery, tide, and antenna conditions. Wind speed follows a repeating cycle, incrementing by 1 km/h per station from 0 up to 82 km/h before resetting to 0, completing a full cycle every 83 stations. Shipment counts increase by 17 per station, starting at 0000 and wrapping around after",
+            "reasoning": "",
+            "telemetry": {
+              "gpu_util_pct": {
+                "min": 54,
+                "max": 100,
+                "mean": 97.86046511627907
+              },
+              "server_footprint_gib": {
+                "min": 37.861236698925495,
+                "max": 39.647323690354824,
+                "mean": 39.272322981683324
+              },
+              "server_lifetime_peak_gib": {
+                "min": 39.306320272386074,
+                "max": 39.647323690354824,
+                "mean": 39.56681122214988
+              },
+              "swap_used_mib": {
+                "min": 1647.0,
+                "max": 1647.0,
+                "mean": 1647.0
+              },
+              "system_used_gib": {
+                "min": 53.4344482421875,
+                "max": 54.946929931640625,
+                "mean": 54.39683355287064
+              }
+            },
+            "mtp_acceptance": {
+              "accepted": 77,
+              "drafted": 94
+            },
+            "context": 16384,
+            "expected_prompt_tokens": 16384,
+            "needle_found": true
+          },
+          {
+            "ttft_s": 40.506244666990824,
+            "elapsed_s": 42.4773215840105,
+            "client_decode_tps": 64.43178290171842,
+            "token_events": 18,
+            "finish_reason": "length",
+            "timings": {},
+            "usage": {
+              "prompt_tokens": 32640,
+              "completion_tokens": 128,
+              "total_tokens": 32768,
+              "input_tokens": 32640,
+              "output_tokens": 128,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "time_to_first_token": 40.5,
+              "time_to_first_visible_token": 40.5,
+              "total_time": 42.47,
+              "prompt_eval_duration": 40.5,
+              "generation_duration": 1.97,
+              "prompt_tokens_per_second": 806.01,
+              "generation_tokens_per_second": 64.91
+            },
+            "output": "The reference code for the Aurora relay is **MAPLE-4726**.\n\n**Summary:**\n\nThe field journal documents readings from 991 relay stations (Station 00000 through Station 00990) associated with the Aurora relay network. Wind speed follows a repeating sawtooth pattern, cycling from 0 to 82 km/h and then resetting to 0, with the cycle repeating every 83 stations. Shipment counts increase by 17 per station, wrapping around after reaching 7908 (at Station 00931) back to ",
+            "reasoning": "",
+            "telemetry": {
+              "gpu_util_pct": {
+                "min": 91,
+                "max": 100,
+                "mean": 99.35064935064935
+              },
+              "server_footprint_gib": {
+                "min": 38.06790169328451,
+                "max": 40.18518074601889,
+                "mean": 39.84064878320152
+              },
+              "server_lifetime_peak_gib": {
+                "min": 39.647323690354824,
+                "max": 40.18518074601889,
+                "mean": 40.03707160723287
+              },
+              "swap_used_mib": {
+                "min": 1647.0,
+                "max": 1647.0,
+                "mean": 1647.0
+              },
+              "system_used_gib": {
+                "min": 53.90577697753906,
+                "max": 55.13346862792969,
+                "mean": 54.72223475072291
+              }
+            },
+            "mtp_acceptance": {
+              "accepted": 73,
+              "drafted": 88
+            },
+            "context": 32768,
+            "expected_prompt_tokens": 32640,
+            "needle_found": true
+          }
+        ],
+        "chat": {
+          "reasoning": {
+            "ttft_s": 0.25050891702994704,
+            "elapsed_s": 30.697697499999776,
+            "client_decode_tps": 68.08510396127349,
+            "token_events": 236,
+            "finish_reason": "stop",
+            "timings": {},
+            "usage": {
+              "prompt_tokens": 56,
+              "completion_tokens": 2074,
+              "total_tokens": 2130,
+              "input_tokens": 56,
+              "output_tokens": 2074,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 1682
+              },
+              "time_to_first_token": 0.25,
+              "time_to_first_visible_token": 0.25,
+              "total_time": 30.69,
+              "prompt_eval_duration": 0.25,
+              "generation_duration": 30.45,
+              "prompt_tokens_per_second": 228.18,
+              "generation_tokens_per_second": 68.12
+            },
+            "output": "## The Solution\n\n**Start both hourglasses at the same time** (time = 0), and begin your 15‑minute count then.\n\n| Time | Event |\n|------|-------|\n| **0:00** | Flip both the 7‑minute and the 11‑minute glasses. Start timing. |\n| **7:00** | The 7‑minute glass runs out. **Flip it over immediately** (it starts running again). |\n| **11:00** | The 11‑minute glass runs out. At this instant the 7‑minute glass has been running for 4 minutes, so **4 minutes' worth of sand sits in its bottom bulb** (3 minutes' worth is still up top). **Flip the 7‑minute glass over.** |\n| **15:00** | The flipped 7‑minute glass drains its 4 minutes of sand and runs out. **Stop — exactly 15 minutes have passed.** |\n\n## Why it works\n\nThe key insight is that you don't need a full run of the 7‑minute glass — you need its *leftover*.\n\n- From 7:00 to 11:00 the small glass ran for **4 minutes**, so exactly 4 minutes of sand collected in the bottom bulb.\n- Turning it over puts that 4 minutes back on top, and it will drain in exactly 4 minutes.\n- 11 + 4 = **15 minutes**.\n\n(Equivalently: 15 = 11 + (11 − 7), using the 11‑glass for the bulk and the difference between the two glasses for the extra 4 minutes.)\n\n**Assumptions:** the sand flows at a steady rate, and flipping an hourglass is instantaneous.",
+            "reasoning": "\nWe need to measure exactly 15 minutes using a 7-minute and an 11-minute hourglass, starting with both hourglasses full (i.e., both start running simultaneously with sand in the top).\n\nClassic solution: Start both hourglasses at the same time (time 0). The 7-minute runs out at 7; flip it immediately. The 11-minute runs out at 11; at that moment the 7-minute glass has been running for 4 minutes since its flip, so it has 3 minutes of sand remaining in the top (it will run out at 14). Flip the 7-minute glass at time 11 — it now has 3 minutes worth... wait, careful.\n\nLet's think: at time 7, the 7-glass is empty on top, full at bottom. Flip it: it starts running again, will run out at 14. At time 11, the 11-glass runs out. The 7-glass has been running since 7, so 4 minutes elapsed, 3 minutes of sand remain in top. Now flip the 7-glass: the 3 minutes of sand that had accumulated in the bottom now goes to top, so it will run for 3 minutes, running out at 14. Hmm, that gives 14, not 15.\n\nAlternative: at time 11, flip the 7-glass so it runs the remaining 3 minutes... Actually we want 15 = 11 + 4, or 7 + 8, or 11 + 4.\n\nBetter: Start both at time 0. 7-glass runs out at 7. Flip it. At 11, 11-glass runs out; 7-glass has 3 minutes left in top (running since 7). Flip the 7-glass at time 11: now the 3 minutes of sand is on top and will run out at 14. Hmm.\n\nAlternative approach: 15 = 4 + 11. We need to measure 4 minutes: at time 7 flip the 7-glass; at time 11 the 11-glass empties, and the 7-glass has 3 minutes remaining in top — flip it and it runs 3 minutes → 14. Not 4.\n\nLet's think: 15 = 7 + 7 + 1? Or 15 = 11 + 4 where 4 = 11 - 7. To get 4 minutes: start both at 0; 7 empties at 7; flip 7-glass; 11 empties at 11; at that point 7-glass has 4 minutes of sand in the bottom (it ran 4 minutes since flip at 7). Flip the 7-glass: now 4 minutes of sand is on top, runs out at 15. Yes! That's the trick: flip the 7-glass at time 11, so the sand that fell (4 minutes' worth) is now on top and takes 4 minutes to run down, ending at 15.\n\nWait, but careful: at time 11, the 7-glass has 3 minutes in the top and 4 minutes in the bottom. If we flip it, the 4 minutes goes to top and runs for 4 minutes → ends at 15. Yes! That's correct. But we need to know when to start timing: we start timing at time 0 (both glasses full, start both). Then at time 15 we're done. But the question says \"measure exactly 15 minutes starting with both hourglasses full\" — so total elapsed from start is 15 minutes. So the answer: start both simultaneously; when the 7 runs out (at 7 min), flip it; when the 11 runs out (at 11 min), flip the 7 again — it now has 4 minutes of sand in the top and will run out at exactly 15 minutes.\n\nHmm, but wait: does flipping the 7-glass at time 11 give exactly 4 minutes? The 7-glass was flipped at 7 and ran until 11, so 4 minutes of sand fell into the bottom. Flipping puts that 4 minutes' worth on top, which takes 4 minutes to drain (assuming uniform flow). So it runs out at 15. \n\nAlternatively, another solution: 15 = 11 + 4 where you measure 4 by... same thing.\n\nAnother solution: Start both. At 7, flip 7. At 11, 11-glass empty — flip 11-glass? Hmm, alternative: at time 7 flip the 7-glass; at time 11 flip the 11-glass (it's empty, so flipping restarts it, running 11 → 22). Not helpful.\n\nAnother: at time 7, flip 7-glass. At time 11, the 7-glass has 3 min left in top; let it run out at 14, then... we need 1 more minute. Not simple.\n\nSo the clean answer: total 15 minutes from start.\n\nBut maybe the intended interpretation: measure 15 minutes of a process, i.e., you need a 15-minute interval. The above works: start both at time 0, and the interval ends at 15.\n\nAlternatively, if you want to start the 15-minute measurement at some arbitrary point... but the problem says starting with both hourglasses full, so start timing at 0.\n\nLet me also present an alternative: 15 = 7 + 8? Or 15 = 11 + 4.\n\nAlso alternative solution: Start both. At 7 min, flip the 7-glass. At 11 min, flip the 7-glass (4 min of sand now on top) → runs out at 15. Same.\n\nAnother alternative: Start both. At 7, flip 7. At 11, 11 empties; flip 11-glass and let it run... no.\n\nLet me also verify a second distinct solution: Start both. When 7 empties (t=7), flip it. When 11 empties (t=11), flip the 7-glass so it has 4 min on top → t=15. Done.\n\nAlternatively: Start both. At t=7 flip 7. At t=11 flip 11 (restart 11). At t=14 the 7-glass empties (it ran 7→14). Hmm, at t=14 flip... no.\n\nAnother: Start both. At t=7, flip 7-glass. At t=11, the 7-glass has 3 min left; flip the 11-glass (empty, restart) — no.\n\nI'll present the main solution with a clear timeline table, plus note the assumption (uniform sand flow, instantaneous flips).\n\nAlso could mention an alternative: measure 15 = 11 + 4 by using the 4-minute remainder differently: Start both; at t=7 flip 7; at t=11 flip 7 → 4 min → t=15. Yes.\n\nLet me write it up nicely.\n\nAlso mention: if you want the 15 minutes to begin at a moment when both glasses are full (as stated), just start timing then.\n\nI'll include a timeline table.\n\nAlso maybe mention a variant that doesn't require starting the timing at t=0: Actually with both full at start, timing starts at 0.\n\nWrite answer.",
+            "telemetry": {
+              "gpu_util_pct": {
+                "min": 76,
+                "max": 93,
+                "mean": 90.56896551724138
+              },
+              "server_footprint_gib": {
+                "min": 37.56089795380831,
+                "max": 38.467331014573574,
+                "mean": 37.6764723066369
+              },
+              "server_lifetime_peak_gib": {
+                "min": 40.18518074601889,
+                "max": 40.18518074601889,
+                "mean": 40.18518074601889
+              },
+              "swap_used_mib": {
+                "min": 1647.0,
+                "max": 1647.0,
+                "mean": 1647.0
+              },
+              "system_used_gib": {
+                "min": 52.969085693359375,
+                "max": 54.03730773925781,
+                "mean": 53.378704991833914
+              }
+            },
+            "mtp_acceptance": {
+              "accepted": 608,
+              "drafted": 769
+            }
+          },
+          "python": {
+            "ttft_s": 0.24735920794773847,
+            "elapsed_s": 23.384774082980584,
+            "client_decode_tps": 74.38168910810771,
+            "token_events": 176,
+            "finish_reason": "stop",
+            "timings": {},
+            "usage": {
+              "prompt_tokens": 54,
+              "completion_tokens": 1722,
+              "total_tokens": 1776,
+              "input_tokens": 54,
+              "output_tokens": 1722,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 1016
+              },
+              "time_to_first_token": 0.24,
+              "time_to_first_visible_token": 0.24,
+              "total_time": 23.38,
+              "prompt_eval_duration": 0.24,
+              "generation_duration": 23.14,
+              "prompt_tokens_per_second": 223.49,
+              "generation_tokens_per_second": 74.43
+            },
+            "output": "```python\n\"\"\"Merge overlapping or touching closed intervals.\"\"\"\n\nfrom typing import Iterable, List, Sequence\n\n\ndef merge_intervals(intervals: Iterable[Sequence]) -> List[List]:\n    \"\"\"Return a new list of merged, non-overlapping closed intervals.\n\n    Two closed intervals are merged when they overlap *or* merely touch\n    (e.g. [1, 2] and [2, 3] -> [1, 3]).\n\n    The input may be empty, unsorted, or contain duplicates/nested ranges.\n    The caller's data is never mutated: every interval is copied into a\n    fresh list before any sorting or merging happens.\n\n    Args:\n        intervals: Iterable of 2-item sequences, e.g. [[1, 3], [2, 6]].\n\n    Returns:\n        A new list of [start, end] lists sorted by start, then by end.\n\n    Raises:\n        ValueError: If an interval is not a 2-item sequence or is inverted.\n    \"\"\"\n    # Copy first: sorting or editing the caller's lists would be a side effect.\n    normalised: List[List] = []\n    for interval in intervals:\n        start, end = interval\n        if start > end:\n            raise ValueError(f\"inverted interval: [{start}, {end}]\")\n        normalised.append([start, end])\n\n    if not normalised:\n        return []\n\n    normalised.sort(key=lambda iv: (iv[0], iv[1]))\n\n    merged: List[List] = [normalised[0]]\n    for start, end in normalised[1:]:\n        last = merged[-1]\n        if start <= last[1]:          # overlaps, or touches at last[1]\n            if end > last[1]:         # extend (handles fully nested ranges)\n                last[1] = end\n        else:\n            merged.append([start, end])\n\n    return merged\n\n\nif __name__ == \"__main__\":\n    data = [[1, 3], [2, 6], [8, 10], [15, 18]]\n    snapshot = [list(iv) for iv in data]\n    assert merge_intervals(data) == [[1, 6], [8, 10], [15, 18]] and data == snapshot\n    assert merge_intervals([]) == [] and merge_intervals([[1, 2], [2, 3]]) == [[1, 3]]\n    print(\"all assertions passed\")\n```\n\nNotes:\n\n- **Non-mutating:** intervals are copied into new lists before `sort()`, so the caller's list order and contents are untouched (verified by the first assertion).\n- **Touching vs. overlapping:** the condition `start <= last[1]` treats a shared endpoint as mergeable; use `start < last[1]` if you want strictly-overlapping-only semantics.\n- **Nested/duplicate ranges:** the `if end > last[1]` guard prevents shrinking the running interval, so `[[1, 10], [2, 3]]` correctly yields `[[1, 10]]`.\n- **Complexity:** O(n log n) time from the sort, O(n) extra space.",
+            "reasoning": "\nThe user wants Python 3 code for `merge_intervals(intervals)` that merges overlapping or touching closed intervals. Support empty input, don't mutate caller's data. Include two assertions.\n\nKey points:\n- Closed intervals [a, b]. Touching means e.g. [1,2] and [2,3] → merge to [1,3].\n- Empty input → return empty list.\n- Don't mutate caller's data: create new tuples/lists, don't sort in place.\n- Include two assertions — probably assertions demonstrating behavior, e.g. in a `__main__` block or doctest-like asserts. Let me include two assertions as tests.\n\nLet me write clean code:\n\n```python\nfrom typing import Iterable, List, Sequence, Tuple\n\n\ndef merge_intervals(intervals):\n    \"\"\"Merge overlapping or touching closed intervals.\n\n    Accepts any iterable of 2-item sequences (lists or tuples).\n    Returns a new list of [start, end] lists sorted by start; the\n    caller's data is never mutated.\n    \"\"\"\n    # Normalise into fresh lists so nothing shared with the caller is touched.\n    normalised = [[int(iv[0]), int(iv[1])] for iv in intervals]\n\n    if not normalised:\n        return []\n\n    normalised.sort(key=lambda iv: (iv[0], iv[1]))\n\n    merged = [normalised[0]]\n    for start, end in normalised[1:]:\n        last = merged[-1]\n        # Closed intervals touch when next.start <= last.end.\n        if start <= last[1]:\n            if end > last[1]:\n                last[1] = end\n        else:\n            merged.append([start, end])\n    return merged\n```\n\nWait — `int()` conversion may be undesirable if intervals contain floats. Better to just copy values without coercion: `[iv[0], iv[1]]`. Actually to preserve types, just copy. But should we validate start <= end? Could raise ValueError. Let's keep it simple but maybe validate.\n\nAlso note: `normalised.sort()` sorts the new list, not the caller's — fine.\n\nTwo assertions: e.g.\n\n```python\nif __name__ == \"__main__\":\n    assert merge_intervals([]) == []\n    assert merge_intervals([[1, 3], [2, 6], [8, 10], [15, 18]]) == [[1, 6], [8, 10], [15, 18]]\n```\n\nMaybe better to include assertions that also check non-mutation. But requirement says \"Include two assertions.\" I'll include exactly two assertions in a test/demo block. Perhaps make them meaningful: one for empty input + touching merge, one for non-mutation. Hmm, two assertions total. Let me do:\n\n1. `assert merge_intervals([[1, 3], [2, 6], [8, 10], [15, 18]]) == [[1, 6], [8, 10], [15, 18]]`\n2. `assert merge_intervals([]) == [] and merge_intervals([[1, 2], [2, 3]]) == [[1, 3]]`\n\nHmm, maybe better to have the two assertions cover: empty input, and merging/touching + non-mutation. Let me write:\n\n```python\nif __name__ == \"__main__\":\n    data = [[1, 3], [2, 6], [8, 10], [15, 18]]\n    snapshot = [list(iv) for iv in data]\n    assert merge_intervals(data) == [[1, 6], [8, 10], [15, 18]] and data == snapshot\n    assert merge_intervals([]) == [] and merge_intervals([[1, 2], [2, 3]]) == [[1, 3]]\n```\n\nThat's two assertions covering everything. Good.\n\nAlso handle tuples input: return lists or preserve type? I'll return lists of lists, documented. Or maybe return same type as input elements? Simpler: return list of lists.\n\nEdge: intervals given as tuples — `[iv[0], iv[1]]` works.\n\nAlso should handle unsorted input, nested intervals, duplicates.\n\nLet me also mention complexity O(n log n).\n\nI'll add a brief explanation after the code. Keep it concise.\n\nOne more consideration: should touching intervals like [1,2] and [2,3] merge? Yes, \"touching\" specified. What about [1,2] and [2.5,3]? Not touching, no merge.\n\nWrite final answer.",
+            "telemetry": {
+              "gpu_util_pct": {
+                "min": 83,
+                "max": 94,
+                "mean": 90.6590909090909
+              },
+              "server_footprint_gib": {
+                "min": 37.51487749069929,
+                "max": 37.85437035560608,
+                "mean": 37.613545736297965
+              },
+              "server_lifetime_peak_gib": {
+                "min": 40.18518074601889,
+                "max": 40.18518074601889,
+                "mean": 40.18518074601889
+              },
+              "swap_used_mib": {
+                "min": 1647.0,
+                "max": 1647.0,
+                "mean": 1647.0
+              },
+              "system_used_gib": {
+                "min": 53.59906005859375,
+                "max": 54.201568603515625,
+                "mean": 53.83612268621271
+              }
+            },
+            "mtp_acceptance": {
+              "accepted": 841,
+              "drafted": 1012
+            }
+          },
+          "math": {
+            "ttft_s": 0.3101309160119854,
+            "elapsed_s": 18.953621249995194,
+            "client_decode_tps": 91.93557479286666,
+            "token_events": 156,
+            "finish_reason": "stop",
+            "timings": {},
+            "usage": {
+              "prompt_tokens": 60,
+              "completion_tokens": 1715,
+              "total_tokens": 1775,
+              "input_tokens": 60,
+              "output_tokens": 1715,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 749
+              },
+              "time_to_first_token": 0.3,
+              "time_to_first_visible_token": 0.31,
+              "total_time": 18.95,
+              "prompt_eval_duration": 0.3,
+              "generation_duration": 18.64,
+              "prompt_tokens_per_second": 197.08,
+              "generation_tokens_per_second": 91.99
+            },
+            "output": "## Setting Up\n\nWe need $n$ satisfying the system\n\n$$n \\equiv 3 \\pmod 7,\\qquad n \\equiv 4 \\pmod 9,\\qquad n \\equiv 8 \\pmod{11}.$$\n\nSince $7, 9, 11$ are pairwise coprime, the Chinese Remainder Theorem guarantees a unique solution modulo $M = 7\\cdot 9\\cdot 11 = 693$.\n\n## Step 1: Combine the first two congruences\n\nFrom $n \\equiv 4 \\pmod 9$ write\n$$n = 4 + 9k.$$\n\nSubstitute into $n \\equiv 3 \\pmod 7$:\n$$4 + 9k \\equiv 3 \\pmod 7 \\;\\Longrightarrow\\; 4 + 2k \\equiv 3 \\pmod 7 \\;\\Longrightarrow\\; 2k \\equiv -1 \\equiv 6 \\pmod 7.$$\n\nSince $2^{-1} \\equiv 4 \\pmod 7$ (because $2\\cdot 4 = 8 \\equiv 1$), multiply both sides by 4:\n$$k \\equiv 24 \\equiv 3 \\pmod 7.$$\n\nSo $k = 3 + 7m$, giving\n$$n = 4 + 9(3+7m) = 31 + 63m.$$\n\n(Check: $31 = 4\\cdot7+3$ ✓ and $31 = 3\\cdot 9 + 4$ ✓.)\n\n## Step 2: Impose the third congruence\n\n$$31 + 63m \\equiv 8 \\pmod{11}.$$\n\nReduce: $31 \\equiv 9 \\pmod{11}$ and $63 \\equiv 8 \\pmod{11}$, so\n$$9 + 8m \\equiv 8 \\pmod{11} \\;\\Longrightarrow\\; 8m \\equiv -1 \\equiv 10 \\pmod{11}.$$\n\nSince $8 \\cdot 7 = 56 = 5\\cdot 11 + 1$, we have $8^{-1} \\equiv 7 \\pmod{11}$. Thus\n$$m \\equiv 7 \\cdot 10 = 70 \\equiv 4 \\pmod{11}.$$\n\nTaking $m = 4$:\n$$n = 31 + 63(4) = 31 + 252 = \\boxed{283}.$$\n\n## Verification\n\n- $283 = 40\\cdot 7 + 3 \\Rightarrow 283 \\bmod 7 = 3$ ✓\n- $283 = 31\\cdot 9 + 4 \\Rightarrow 283 \\bmod 9 = 4$ ✓\n- $283 = 25\\cdot 11 + 8 \\Rightarrow 283 \\bmod 11 = 8$ ✓\n\n## Cross-check via the CRT formula\n\nWith $M = 693$: $M_1 = 99,\\ M_2 = 77,\\ M_3 = 63$.\n\n- $99 \\equiv 1 \\pmod 7 \\Rightarrow y_1 = 1$\n- $77 \\equiv 5 \\pmod 9$, and $5\\cdot 2 = 10 \\equiv 1 \\Rightarrow y_2 = 2$\n- $63 \\equiv 8 \\pmod{11}$, and $8\\cdot 7 = 56 \\equiv 1 \\Rightarrow y_3 = 7$\n\n$$n \\equiv 3(99)(1) + 4(77)(2) + 8(63)(7) = 297 + 616 + 3528 = 4441 \\pmod{693}$$\n$$4441 - 6\\cdot 693 = 4441 - 4158 = 283 \\ \\checkmark$$\n\n**Answer:** $n = 283$; the full solution set is $n = 283 + 693t$ for $t = 0, 1, 2, \\dots$",
+            "reasoning": "\nWe need n ≡ 3 mod 7, n ≡ 4 mod 9, n ≡ 8 mod 11. Modulus 7·9·11 = 693.\n\nSolve: n ≡ 4 mod 9, so n = 4 + 9k. Then mod 7: 4 + 9k ≡ 3 mod 7 → 4 + 2k ≡ 3 mod 7 → 2k ≡ -1 ≡ 6 mod 7 → k ≡ 3 mod 7 (since 2·3=6). So k = 3 + 7m, n = 4 + 9(3+7m) = 31 + 63m.\n\nCheck: 31 mod 7 = 3 ✓, 31 mod 9 = 4 ✓.\n\nNow mod 11: 31 + 63m ≡ 8 mod 11. 31 mod 11 = 9, 63 mod 11 = 8. So 9 + 8m ≡ 8 mod 11 → 8m ≡ -1 ≡ 10 mod 11 → multiply by inverse of 8 mod 11. 8·7 = 56 = 55+1 ≡ 1, so inverse is 7. m ≡ 7·10 = 70 ≡ 70 - 66 = 4 mod 11. So m = 4: n = 31 + 63·4 = 31 + 252 = 283.\n\nCheck: 283 / 7 = 40·7 = 280, remainder 3 ✓. 283 / 9 = 31·9 = 279, remainder 4 ✓. 283 / 11 = 25·11 = 275, remainder 8 ✓.\n\nAnswer: 283. General solution 283 + 693t.\n\nLet me also show CRT formula approach as verification.\n\nCRT: M = 693. M1 = 693/7 = 99, need 99 x ≡ 1 mod 7: 99 mod 7 = 1 (98=14·7), so x=1, term = 3·99·1 = 297. M2 = 693/9 = 77, 77 mod 9 = 5 (72), need 5x ≡ 1 mod 9 → x = 2 (10 ≡ 1). Term = 4·77·2 = 616. M3 = 693/11 = 63, 63 mod 11 = 8, need 8x ≡ 1 mod 11 → x = 7. Term = 8·63·7 = 3528. Sum = 297 + 616 + 3528 = 4441. 4441 mod 693: 693·6 = 4158, 4441 - 4158 = 283. ✓\n\nGreat, present both.",
+            "telemetry": {
+              "gpu_util_pct": {
+                "min": 90,
+                "max": 93,
+                "mean": 91.66666666666667
+              },
+              "server_footprint_gib": {
+                "min": 37.47793598473072,
+                "max": 37.83830280601978,
+                "mean": 37.58067214054366
+              },
+              "server_lifetime_peak_gib": {
+                "min": 40.18518074601889,
+                "max": 40.18518074601889,
+                "mean": 40.18518074601889
+              },
+              "swap_used_mib": {
+                "min": 1647.0,
+                "max": 1647.0,
+                "mean": 1647.0
+              },
+              "system_used_gib": {
+                "min": 53.834442138671875,
+                "max": 54.37007141113281,
+                "mean": 54.122764587402344
+              }
+            },
+            "mtp_acceptance": {
+              "accepted": 1197,
+              "drafted": 1275
+            }
+          }
+        },
+        "startup": {
+          "pid": 13364,
+          "process_start": "Sat Dec 12 14:40:30 2026",
+          "started": 1797082830.3881202,
+          "port": 8000,
+          "model": "Qwen4-35B-A3B-oQ8e-mtp",
+          "mtp": true,
+          "prefix_cache": false,
+          "ready_seconds": 16.772,
+          "telemetry": {
+            "gpu_util_pct": {
+              "min": 0,
+              "max": 40,
+              "mean": 6.28125
+            },
+            "server_footprint_gib": {
+              "min": 0.057144857943058014,
+              "max": 37.48959255218506,
+              "mean": 20.1883341941622
+            },
+            "server_lifetime_peak_gib": {
+              "min": 0.057144857943058014,
+              "max": 37.69115848094225,
+              "mean": 20.307574222645453
+            },
+            "swap_used_mib": {
+              "min": 1647.0,
+              "max": 1647.0,
+              "mean": 1647.0
+            },
+            "system_used_gib": {
+              "min": 14.53192138671875,
+              "max": 46.68638610839844,
+              "mean": 30.971067905426025
+            }
+          },
+          "model_load_seconds": 12.305,
+          "mtp_activation_logged": true
+        },
+        "smoke": {
+          "id": "chatcmpl-1dcab325",
+          "object": "chat.completion",
+          "created": 1797082848,
+          "model": "Qwen4-35B-A3B-oQ8e-mtp",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "READY"
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 30,
+            "completion_tokens": 1,
+            "total_tokens": 31,
+            "input_tokens": 30,
+            "output_tokens": 1,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "time_to_first_token": 1.55,
+            "total_time": 1.61,
+            "prompt_eval_duration": 1.55,
+            "generation_duration": 0.06,
+            "prompt_tokens_per_second": 19.31,
+            "generation_tokens_per_second": 16.81
+          }
+        }
+      },
+      "off": {
+        "rows": [
+          {
+            "ttft_s": 1.5980263749952428,
+            "elapsed_s": 3.6690068329917267,
+            "client_decode_tps": 61.3236110025214,
+            "token_events": 17,
+            "finish_reason": "length",
+            "timings": {},
+            "usage": {
+              "prompt_tokens": 1024,
+              "completion_tokens": 128,
+              "total_tokens": 1152,
+              "input_tokens": 1024,
+              "output_tokens": 128,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "time_to_first_token": 1.58,
+              "time_to_first_visible_token": 1.58,
+              "total_time": 3.66,
+              "prompt_eval_duration": 1.58,
+              "generation_duration": 2.07,
+              "prompt_tokens_per_second": 646.78,
+              "generation_tokens_per_second": 61.78
+            },
+            "output": "The reference code for the Aurora relay is **MAPLE-4726**.\n\nThe field journal documents readings taken at thirty consecutive stations, numbered 00000 through 00029, as part of the Aurora relay survey. Wind speed increases by exactly 1 km/h at each successive station, starting from 0 km/h at Station 00000 and reaching 29 km/h by the final entry. Shipments follow a steady linear pattern as well, rising by 17 units per station from 0000 at the first station to 0476 at Station",
+            "reasoning": "",
+            "telemetry": {
+              "gpu_util_pct": {
+                "min": 63,
+                "max": 100,
+                "mean": 90.42857142857143
+              },
+              "server_footprint_gib": {
+                "min": 36.51793806999922,
+                "max": 37.364974677562714,
+                "mean": 36.756407579141005
+              },
+              "server_lifetime_peak_gib": {
+                "min": 36.808421693742275,
+                "max": 37.44190949201584,
+                "mean": 37.314522022647516
+              },
+              "swap_used_mib": {
+                "min": 1647.0,
+                "max": 1647.0,
+                "mean": 1647.0
+              },
+              "system_used_gib": {
+                "min": 53.305389404296875,
+                "max": 54.2503662109375,
+                "mean": 53.63286263602121
+              }
+            },
+            "context": 1024,
+            "expected_prompt_tokens": 1024,
+            "needle_found": true
+          },
+          {
+            "ttft_s": 4.868454166979063,
+            "elapsed_s": 7.098781000007875,
+            "client_decode_tps": 56.94232707030314,
+            "token_events": 20,
+            "finish_reason": "length",
+            "timings": {},
+            "usage": {
+              "prompt_tokens": 4096,
+              "completion_tokens": 128,
+              "total_tokens": 4224,
+              "input_tokens": 4096,
+              "output_tokens": 128,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "time_to_first_token": 4.86,
+              "time_to_first_visible_token": 4.86,
+              "total_time": 7.09,
+              "prompt_eval_duration": 4.86,
+              "generation_duration": 2.23,
+              "prompt_tokens_per_second": 842.45,
+              "generation_tokens_per_second": 57.37
+            },
+            "output": "The reference code for the Aurora relay is **MAPLE-4726**.\n\nThe field journal documents readings from 123 relay stations (00000 through 00122), each recording wind speed, shipment count, and crew-logged battery, tide, and antenna data. Wind speed follows a repeating cycle, incrementing by 1 km/h per station from 0 up to 82 km/h, then resetting back to 0 and climbing again. Shipments increase by a constant 17 units per station, starting at 0 and reaching 2,074 by the",
+            "reasoning": "",
+            "telemetry": {
+              "gpu_util_pct": {
+                "min": 93,
+                "max": 100,
+                "mean": 96.92307692307692
+              },
+              "server_footprint_gib": {
+                "min": 36.540420323610306,
+                "max": 38.13967874646187,
+                "mean": 37.46624618997941
+              },
+              "server_lifetime_peak_gib": {
+                "min": 37.44190949201584,
+                "max": 38.151489071547985,
+                "mean": 38.02306286417521
+              },
+              "swap_used_mib": {
+                "min": 1647.0,
+                "max": 1647.0,
+                "mean": 1647.0
+              },
+              "system_used_gib": {
+                "min": 52.72865295410156,
+                "max": 54.76872253417969,
+                "mean": 53.77774869478666
+              }
+            },
+            "context": 4096,
+            "expected_prompt_tokens": 4096,
+            "needle_found": true
+          },
+          {
+            "ttft_s": 9.776625416998286,
+            "elapsed_s": 12.036823624977842,
+            "client_decode_tps": 56.18976227466717,
+            "token_events": 20,
+            "finish_reason": "length",
+            "timings": {},
+            "usage": {
+              "prompt_tokens": 8192,
+              "completion_tokens": 128,
+              "total_tokens": 8320,
+              "input_tokens": 8192,
+              "output_tokens": 128,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "time_to_first_token": 9.77,
+              "time_to_first_visible_token": 9.77,
+              "total_time": 12.03,
+              "prompt_eval_duration": 9.77,
+              "generation_duration": 2.26,
+              "prompt_tokens_per_second": 838.43,
+              "generation_tokens_per_second": 56.61
+            },
+            "output": "The reference code for the Aurora relay is **MAPLE-4726**.\n\nThe field journal documents readings from 247 relay stations (Station 00000 through Station 00246), each recording wind speed, shipment count, and crew-logged battery, tide, and antenna data. Wind speed follows a repeating cycle, climbing from 0 to 82 km/h before resetting to 0, completing three full cycles across the station sequence. Shipments increase by a constant 17 units per station, starting at 0000 and reaching 4182 by the",
+            "reasoning": "",
+            "telemetry": {
+              "gpu_util_pct": {
+                "min": 93,
+                "max": 100,
+                "mean": 98.22727272727273
+              },
+              "server_footprint_gib": {
+                "min": 36.48127732425928,
+                "max": 38.348861552774906,
+                "mean": 37.8588976744901
+              },
+              "server_lifetime_peak_gib": {
+                "min": 38.151489071547985,
+                "max": 38.348861552774906,
+                "mean": 38.268118265000254
+              },
+              "swap_used_mib": {
+                "min": 1647.0,
+                "max": 1647.0,
+                "mean": 1647.0
+              },
+              "system_used_gib": {
+                "min": 52.88832092285156,
+                "max": 54.69071960449219,
+                "mean": 53.86535505814986
+              }
+            },
+            "context": 8192,
+            "expected_prompt_tokens": 8192,
+            "needle_found": true
+          },
+          {
+            "ttft_s": 20.09905154199805,
+            "elapsed_s": 22.376201584003866,
+            "client_decode_tps": 55.77146769306987,
+            "token_events": 20,
+            "finish_reason": "length",
+            "timings": {},
+            "usage": {
+              "prompt_tokens": 16384,
+              "completion_tokens": 128,
+              "total_tokens": 16512,
+              "input_tokens": 16384,
+              "output_tokens": 128,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "time_to_first_token": 20.09,
+              "time_to_first_visible_token": 20.09,
+              "total_time": 22.37,
+              "prompt_eval_duration": 20.09,
+              "generation_duration": 2.28,
+              "prompt_tokens_per_second": 815.47,
+              "generation_tokens_per_second": 56.19
+            },
+            "output": "The reference code for the Aurora relay is **MAPLE-4726**.\n\nThe field journal documents readings from 497 relay stations (00000 through 00496), each logging wind speed, shipment count, and crew observations of battery, tide, and antenna conditions. Wind speed follows a repeating cycle, incrementing by 1 km/h per station and resetting to 0 after reaching 82 km/h, producing a sawtooth pattern across the entire log. Shipment counts increase by 17 per station, wrapping around from 7905 back to 00",
+            "reasoning": "",
+            "telemetry": {
+              "gpu_util_pct": {
+                "min": 93,
+                "max": 100,
+                "mean": 98.97560975609755
+              },
+              "server_footprint_gib": {
+                "min": 36.755340434610844,
+                "max": 38.678191997110844,
+                "mean": 38.338315496539195
+              },
+              "server_lifetime_peak_gib": {
+                "min": 38.348861552774906,
+                "max": 38.678253032267094,
+                "mean": 38.60132640545688
+              },
+              "swap_used_mib": {
+                "min": 1647.0,
+                "max": 1647.0,
+                "mean": 1647.0
+              },
+              "system_used_gib": {
+                "min": 52.88481140136719,
+                "max": 54.59527587890625,
+                "mean": 54.02440736351944
+              }
+            },
+            "context": 16384,
+            "expected_prompt_tokens": 16384,
+            "needle_found": true
+          },
+          {
+            "ttft_s": 38.93392766697798,
+            "elapsed_s": 41.278819959028624,
+            "client_decode_tps": 54.160270145686106,
+            "token_events": 20,
+            "finish_reason": "length",
+            "timings": {},
+            "usage": {
+              "prompt_tokens": 32640,
+              "completion_tokens": 128,
+              "total_tokens": 32768,
+              "input_tokens": 32640,
+              "output_tokens": 128,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "time_to_first_token": 38.92,
+              "time_to_first_visible_token": 38.92,
+              "total_time": 41.27,
+              "prompt_eval_duration": 38.92,
+              "generation_duration": 2.35,
+              "prompt_tokens_per_second": 838.56,
+              "generation_tokens_per_second": 54.56
+            },
+            "output": "The reference code for the Aurora relay is **MAPLE-4726**.\n\n**Summary:**\n\nThe field journal documents readings from 991 relay stations (Station 00000 through Station 000990), each logging wind speed, shipment count, and crew observations of battery, tide, and antenna conditions. Wind speed follows a repeating sawtooth pattern, cycling from 0 to 82 km/h before resetting to 0, with the cycle repeating approximately every 83 stations. Shipment counts increase by 17 per station, wrapping around after reaching 790",
+            "reasoning": "",
+            "telemetry": {
+              "gpu_util_pct": {
+                "min": 93,
+                "max": 100,
+                "mean": 99.32894736842105
+              },
+              "server_footprint_gib": {
+                "min": 37.096114970743656,
+                "max": 39.14039597660303,
+                "mean": 38.821067066176944
+              },
+              "server_lifetime_peak_gib": {
+                "min": 38.678253032267094,
+                "max": 39.14039597660303,
+                "mean": 39.03782258182764
+              },
+              "swap_used_mib": {
+                "min": 1647.0,
+                "max": 1647.0,
+                "mean": 1647.0
+              },
+              "system_used_gib": {
+                "min": 53.3603515625,
+                "max": 54.7091064453125,
+                "mean": 54.289409035130554
+              }
+            },
+            "context": 32768,
+            "expected_prompt_tokens": 32640,
+            "needle_found": true
+          }
+        ],
+        "chat": {},
+        "startup": {
+          "pid": 14218,
+          "process_start": "Sat Dec 12 14:43:41 2026",
+          "started": 1797083021.170073,
+          "port": 8000,
+          "model": "Qwen4-35B-A3B-oQ8e-mtp",
+          "mtp": false,
+          "prefix_cache": false,
+          "ready_seconds": 16.711,
+          "telemetry": {
+            "gpu_util_pct": {
+              "min": 0,
+              "max": 80,
+              "mean": 7.40625
+            },
+            "server_footprint_gib": {
+              "min": 0.057999372482299805,
+              "max": 36.62166906148195,
+              "mean": 19.712920432369554
+            },
+            "server_lifetime_peak_gib": {
+              "min": 0.057999372482299805,
+              "max": 36.808421693742275,
+              "mean": 19.85010411422099
+            },
+            "swap_used_mib": {
+              "min": 1647.0,
+              "max": 1647.0,
+              "mean": 1647.0
+            },
+            "system_used_gib": {
+              "min": 14.62164306640625,
+              "max": 47.04803466796875,
+              "mean": 31.258992671966553
+            }
+          },
+          "model_load_seconds": 12.299,
+          "mtp_activation_logged": false
+        },
+        "smoke": {
+          "id": "chatcmpl-9ca76a27",
+          "object": "chat.completion",
+          "created": 1797083039,
+          "model": "Qwen4-35B-A3B-oQ8e-mtp",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "READY"
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 30,
+            "completion_tokens": 1,
+            "total_tokens": 31,
+            "input_tokens": 30,
+            "output_tokens": 1,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "time_to_first_token": 1.59,
+            "total_time": 1.62,
+            "prompt_eval_duration": 1.59,
+            "generation_duration": 0.03,
+            "prompt_tokens_per_second": 18.86,
+            "generation_tokens_per_second": 38.76
+          }
+        }
+      }
+    },
+    "validation": {
+      "pid": 14686,
+      "process_start": "Sat Dec 12 14:45:28 2026",
+      "started": 1797083128.201791,
+      "port": 8000,
+      "model": "Qwen4-35B-A3B-oQ8e-mtp",
+      "mtp": true,
+      "prefix_cache": true,
+      "ready_seconds": 16.417,
+      "response": {
+        "id": "chatcmpl-9e721978",
+        "object": "chat.completion",
+        "created": 1797083146,
+        "model": "Qwen4-35B-A3B-oQ8e-mtp",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "READY"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 30,
+          "completion_tokens": 1,
+          "total_tokens": 31,
+          "input_tokens": 30,
+          "output_tokens": 1,
+          "prompt_tokens_details": {
+            "cached_tokens": 25
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "time_to_first_token": 1.53,
+          "total_time": 1.56,
+          "prompt_eval_duration": 1.53,
+          "generation_duration": 0.03,
+          "prompt_tokens_per_second": 3.27,
+          "generation_tokens_per_second": 31.21
+        }
+      },
+      "models_entry": {
+        "id": "Qwen4-35B-A3B-oQ8e-mtp",
+        "object": "model",
+        "created": 1797083170,
+        "owned_by": "omlx",
+        "model_type": "vlm",
+        "max_model_len": 32768
+      },
+      "health": {
+        "status": "healthy",
+        "default_model": "Qwen4-35B-A3B-oQ8e-mtp",
+        "engine_pool": {
+          "model_count": 1,
+          "loaded_count": 1,
+          "final_ceiling": 51539607552,
+          "current_model_memory": 40964056890
+        },
+        "mcp": null,
+        "pid": 14686
+      },
+      "tcp_listener": "127.0.0.1:8000",
+      "chat_http_status": 200,
+      "stream": {
+        "ttft_s": 0.08136170799843967,
+        "elapsed_s": 0.10968362499261275,
+        "client_decode_tps": 0.0,
+        "token_events": 1,
+        "finish_reason": "stop",
+        "timings": {},
+        "usage": {
+          "prompt_tokens": 30,
+          "completion_tokens": 1,
+          "total_tokens": 31,
+          "input_tokens": 30,
+          "output_tokens": 1,
+          "prompt_tokens_details": {
+            "cached_tokens": 25
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "time_to_first_token": 0.08,
+          "time_to_first_visible_token": 0.08,
+          "total_time": 0.11,
+          "prompt_eval_duration": 0.08,
+          "generation_duration": 0.03,
+          "prompt_tokens_per_second": 64.36,
+          "generation_tokens_per_second": 34.42
+        },
+        "output": "READY",
+        "reasoning": ""
+      },
+      "swap_at_completion": "total = 3072.00M  used = 1647.00M  free = 1425.00M  (encrypted)",
+      "checks": [
+        "The restored server listened only on 127.0.0.1:8000. The browser chat returned HTTP 200 and streaming chat returned READY.",
+        "The hourglass solution reached 15 minutes, the Python response passed both assertions, and the modular arithmetic solution found 283."
+      ]
+    }
   }
 }

@@ -79,10 +79,6 @@ Native synthetic tests use standard autoregressive decoding and one timed repeti
 | prompt-32768 | 32662 | 96 | 13.24 | 127.32 |
 | prompt-65536 | 65430 | 96 | 27.24 | 108.78 |
 
-## Apple M1 Max comparison
-
-Use the portable chat mode with the same fixture directory on the 64 GB M1 Max and record the oMLX version, quantization, and decoding mode. Compare the OpenAI streaming tests using actual token counts and the same output limits. The native synthetic sweep and independent published oMLX results use different workloads.
-
 ## Observations
 
 - At 4K, MTP depth 1 increased decode throughput from 114.80 to 140.24 tok/s. Depth 2 reached 142.80 tok/s at 4K and 142.18 tok/s at 16K. Depth 1 remains the serving default.
@@ -91,3 +87,44 @@ Use the portable chat mode with the same fixture directory on the 64 GB M1 Max a
 - At 32K, the adapter retained at least 3,562 MiB free while the process held 146 MiB of shared GPU memory throughout the sampled request. The 64K profile retained at least 2,931 MiB free.
 - The Python response produced a merge implementation and two assertions. The math response found and verified 283. The long-context response retrieved MAPLE-4726 from the first line. The hourglass response gave the correct sequence of flips and reached its output limit near the end of the explanation.
 - The restored default server became healthy in 7.707 s. The web UI returned HTTP 200 and both OpenAI-compatible chat modes returned the requested word.
+
+## Apple M1 Max oMLX benchmarks
+
+Started 2026-12-12T13:40:27.880474+00:00 on macOS 27.2.1. oMLX 0.8.5, MLX 0.32.5, model `Qwen4-35B-A3B-oQ8e-mtp`.
+Model revision `a6ecad024f2202ba0f0969d5f98d2e4498494619`. Raw samples in `benchmarks/20261212-144027-omlx`.
+
+Each mode uses a new server and one timed request per context with prefix reuse disabled. The 32K row reserves 128 tokens for the response. TTFT is measured by the streaming client. Prompt and decode rates come from oMLX usage. The first sweep request can include Metal compilation. GPU utilization and swap are system-wide. System memory used is calculated as total minus available. Memory and swap figures are sampled maxima.
+
+| MTP | Window | Input | Output | TTFT s | Prompt tok/s | Decode tok/s | Drafts accepted / total | Server footprint GiB | System used GiB | GPU avg / peak % | Swap MiB |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| on | 1K | 1,024 | 128 | 2.34 | 440.73 | 24.74 | 80 / 103 | 38.27 | 54.48 | 65.71 / 100.00 | 1647.00 |
+| on | 4K | 4,096 | 128 | 6.13 | 669.09 | 36.91 | 82 / 97 | 38.86 | 55.34 | 81.50 / 100.00 | 1647.00 |
+| on | 8K | 8,192 | 128 | 10.16 | 806.76 | 45.80 | 74 / 87 | 39.31 | 55.11 | 96.21 / 100.00 | 1647.00 |
+| on | 16K | 16,384 | 128 | 20.98 | 781.06 | 47.18 | 77 / 94 | 39.65 | 54.95 | 97.86 / 100.00 | 1647.00 |
+| on | 32K | 32,640 | 128 | 40.51 | 806.01 | 64.91 | 73 / 88 | 40.19 | 55.13 | 99.35 / 100.00 | 1647.00 |
+| off | 1K | 1,024 | 128 | 1.60 | 646.78 | 61.78 | — | 37.36 | 54.25 | 90.43 / 100.00 | 1647.00 |
+| off | 4K | 4,096 | 128 | 4.87 | 842.45 | 57.37 | — | 38.14 | 54.77 | 96.92 / 100.00 | 1647.00 |
+| off | 8K | 8,192 | 128 | 9.78 | 838.43 | 56.61 | — | 38.35 | 54.69 | 98.23 / 100.00 | 1647.00 |
+| off | 16K | 16,384 | 128 | 20.10 | 815.47 | 56.19 | — | 38.68 | 54.60 | 98.98 / 100.00 | 1647.00 |
+| off | 32K | 32,640 | 128 | 38.93 | 838.56 | 54.56 | — | 39.14 | 54.71 | 99.33 / 100.00 | 1647.00 |
+
+### Startup and validation
+
+- MTP on reached model-ready state in 16.77 s, including 12.30 s to load the model. Kernel-reported peak server footprint during startup was 37.69 GiB.
+- reasoning with MTP on finished with `stop` in 30.70 s. The response is in the JSON report.
+- python with MTP on finished with `stop` in 23.38 s. The response is in the JSON report.
+- math with MTP on finished with `stop` in 18.95 s. The response is in the JSON report.
+- MTP off reached model-ready state in 16.71 s, including 12.30 s to load the model. Kernel-reported peak server footprint during startup was 36.81 GiB.
+- The default server returned the requested READY response over the nonstreaming API and reached model-ready state in 16.42 s.
+- The restored server listened only on 127.0.0.1:8000. The browser chat returned HTTP 200 and streaming chat returned READY.
+- The hourglass solution reached 15 minutes, the Python response passed both assertions, and the modular arithmetic solution found 283.
+
+### MTP comparison
+
+| Window | Decode change with MTP | Reference code found, on / off |
+|---|---:|---|
+| 1K | -60.0% | yes / yes |
+| 4K | -35.7% | yes / yes |
+| 8K | -19.1% | yes / yes |
+| 16K | -16.0% | yes / yes |
+| 32K | +19.0% | yes / yes |
